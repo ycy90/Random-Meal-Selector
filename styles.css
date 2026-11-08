@@ -1,0 +1,42 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  justify-content: center;
+  align-items: center;
+}
+
+.course-card {
+  border: 1px solid red; 
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: center;
+  align-items: flex-start;
+  width: 75%;
+  margin: 0 auto;
+  padding: 10px 15px;
+}
+
+ul {
+  list-style-type: none;
+}
+
+.btn-gruop {
+  display: flex;
+  gap: 5px;
+}
+
+.btn {
+  width: 100%;
+  padding: 10px 40px;
+  border-radius: 10px;
+  background-color: beige;
+}
