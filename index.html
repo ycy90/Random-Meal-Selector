@@ -7,46 +7,177 @@
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-  
+  <section id="main-page">
 <div class="container"> 
   <h1>Bugün Ne Yiyoruz?</h1>
-   <div class="btn-gruop">
-    <button id="twocourse" class="btn">2course</button>
-    <button id="threecourse" class="btn">3 course</button>
-    <button id="dessert" class="btn">Dessert</button>
-  </div> 
-    <div class="course-card">
-    <h2 id="mc-title"></h2>
-      <ul id="mc-ing">
-    
-      </ul>
-    <p id="mc-ins"></p>
-  </div>
-  <div class="course-card">
-    <h2 id="sc-title"></h2>
-       <ul id="sc-ing">
-      
-      </ul>
-    <p id="sc-ins"></p>
-  </div>
-   <div class="course-card">
-    <h2 id="tc-title"></h2>
-      <ul id="tc-ing">
-     
-      </ul>
-    <p id="tc-ins"></p>
-  </div>
- 
-  <h2 id="des-title">Tatlı Seçenekleri</h2>
-  <div class="course-card">
-      
-      <ul id="des-ing">
-   
-      </ul>
-    <p id="des-ins"></p>
-  </div>
+
+<form id="meal-selection-form">
+<div id="monday" class="day">
+  <p>Pazartesi</p> <div class="btn-group"><input type="radio" id="twoc-mon" name="mon-courses" value="2" class="course-radio">
+    <label for="twoc-mon" class="btn">2'li Menü</label>
+    <input type="radio" id="threec-Mon" name="mon-courses" value="3" class="course-radio">
+    <label for="threec-Mon" class="btn">3'lü Menü</label>
+    <input type="radio" id="no-mon" name="mon-courses" value="none" class="course-radio">
+    <label for="no-mon" class="btn btn-secondary">Seçim yok</label></div>
+</div>
+<div id="tuesday" class="day">
+  <p>Salı</p> <div class="btn-group"><input type="radio" id="twoc-tue" name="tue-courses" value="2" class="course-radio">
+    <label for="twoc-tue" class="btn">2'li Menü</label>
+    <input type="radio" id="threec-tue" name="tue-courses" value="3" class="course-radio">
+    <label for="threec-tue" class="btn">3'lü Menü</label>
+    <input type="radio" id="no-tue" name="tue-courses" value="none" class="course-radio">
+    <label for="no-tue" class="btn btn-secondary">Seçim yok</label></div>
+</div>
+<div id="wednesday" class="day">
+  <p>Çarşamba</p> <div class="btn-group"><input type="radio" id="twoc-wed" name="wed-courses" value="2" class="course-radio">
+    <label for="twoc-wed" class="btn">2'li Menü</label>
+    <input type="radio" id="threec-wed" name="wed-courses" value="3" class="course-radio">
+    <label for="threec-wed" class="btn">3'lü Menü</label>
+    <input type="radio" id="no-wed" name="wed-courses" value="none" class="course-radio">
+    <label for="no-wed" class="btn btn-secondary">Seçim yok</label></div>
+</div>
+<div id="thursday" class="day">
+  <p>Perşembe</p> <div class="btn-group"><input type="radio" id="twoc-thu" name="thu-courses" value="2" class="course-radio">
+    <label for="twoc-thu" class="btn">2'li Menü</label>
+    <input type="radio" id="threec-thu" name="thu-courses" value="3" class="course-radio">
+    <label for="threec-thu" class="btn">3'lü Menü</label>
+    <input type="radio" id="no-thu" name="thu-courses" value="none" class="course-radio">
+    <label for="no-thu" class="btn btn-secondary">Seçim yok</label></div>
+</div>
+<div id="friday" class="day">
+  <p>Cuma</p> <div class="btn-group"><input type="radio" id="twoc-fri" name="fri-courses" value="2" class="course-radio">
+    <label for="twoc-fri" class="btn">2'li Menü</label>
+    <input type="radio" id="threec-fri" name="fri-courses" value="3" class="course-radio">
+    <label for="threec-fri" class="btn">3'lü Menü</label>
+    <input type="radio" id="no-fri" name="fri-courses" value="none" class="course-radio">
+    <label for="no-fri" class="btn btn-secondary">Seçim yok</label></div>
+</div>
+<div id="saturday" class="day">
+  <p>Cumartesi</p> <div class="btn-group"><input type="radio" id="twoc-sat" name="sat-courses" value="2" class="course-radio">
+    <label for="twoc-sat" class="btn">2'li Menü</label>
+    <input type="radio" id="threec-sat" name="sat-courses" value="3" class="course-radio">
+    <label for="threec-sat" class="btn">3'lü Menü</label>
+    <input type="radio" id="no-sat" name="sat-courses" value="none" class="course-radio">
+    <label for="no-sat" class="btn btn-secondary">Seçim yok</label></div>
+</div>
+<div id="sunday" class="day">
+  <p>Pazar</p> <div class="btn-group"><input type="radio" id="twoc-sun" name="sun-courses" value="2" class="course-radio">
+    <label for="twoc-sun" class="btn">2'li Menü</label>
+    <input type="radio" id="threec-sun" name="sun-courses" value="3" class="course-radio">
+    <label for="threec-sun" class="btn">3'lü Menü</label>
+    <input type="radio" id="no-sun" name="sun-courses" value="none" class="course-radio">
+    <label for="no-sun" class="btn btn-secondary">Seçim yok</label></div>
   
 </div>
+</form>
+ <button type="button" id="dessert" class="btn">Haftalık Tatlı Seçimi</button>
+ <div class="action-buttons">
+   <button type="button" class="btn" id="generate">Seçim Yap</button>
+   <button type="reset" form="meal-selection-form" class="btn" id="reset">Sıfırla</button>
+ </div>
+  </div>
+</section>
+
+
+
+<section id="weekly-list" aria-labelledby="weekly-list-title">
+  <h2 id="weekly-list-title">Haftalık Liste</h2>
+  <div class="weekly-list">
+    <article class="weekly-day" data-day="monday">
+      <h3>Pazartesi</h3>
+      <div class="weekly-meals" id="monday-meals"></div>
+    </article>
+    <article class="weekly-day" data-day="tuesday">
+      <h3>Salı</h3>
+      <div class="weekly-meals" id="tuesday-meals"></div>
+    </article>
+    <article class="weekly-day" data-day="wednesday">
+      <h3>Çarşamba</h3>
+      <div class="weekly-meals" id="wednesday-meals"></div>
+    </article>
+    <article class="weekly-day" data-day="thursday">
+      <h3>Perşembe</h3>
+      <div class="weekly-meals" id="thursday-meals"></div>
+    </article>
+    <article class="weekly-day" data-day="friday">
+      <h3>Cuma</h3>
+      <div class="weekly-meals" id="friday-meals"></div>
+    </article>
+    <article class="weekly-day" data-day="saturday">
+      <h3>Cumartesi</h3>
+      <div class="weekly-meals" id="saturday-meals"></div>
+    </article>
+    <article class="weekly-day" data-day="sunday">
+      <h3>Pazar</h3>
+      <div class="weekly-meals" id="sunday-meals"></div>
+    </article>
+  </div>
+
+  <template id="weekly-meal-template">
+    <article class="weekly-meal">
+      <h4 class="weekly-meal-title"></h4>
+      <details class="weekly-meal-ingredients-details">
+        <summary>Ingredients</summary>
+        <ul class="weekly-meal-ingredients"></ul>
+      </details>
+      <details class="weekly-meal-instructions-details">
+        <summary>Instructions</summary>
+        <p class="weekly-meal-instructions"></p>
+      </details>
+    </article>
+  </template>
+</section>
+<section id="ing-list" aria-labelledby="ingredients-title">
+  <h2 id="ingredients-title">Ingredients</h2>
+  <div class="ingredients-box">
+    <ul class="ingredient-options">
+      <li><label class="ingredient-option" for="ingredient-pirinc"><input type="checkbox" id="ingredient-pirinc" class="ingredient-checkbox" data-ingredient="Pirinç" value="Pirinç"><span>Pirinç</span></label></li>
+      <li><label class="ingredient-option" for="ingredient-bulgur"><input type="checkbox" id="ingredient-bulgur" class="ingredient-checkbox" data-ingredient="Bulgur" value="Bulgur"><span>Bulgur</span></label></li>
+      <li><label class="ingredient-option" for="ingredient-makarna"><input type="checkbox" id="ingredient-makarna" class="ingredient-checkbox" data-ingredient="Makarna" value="Makarna"><span>Makarna</span></label></li>
+      <li><label class="ingredient-option" for="ingredient-un"><input type="checkbox" id="ingredient-un" class="ingredient-checkbox" data-ingredient="Un" value="Un"><span>Un</span></label></li>
+      <li><label class="ingredient-option" for="ingredient-patates"><input type="checkbox" id="ingredient-patates" class="ingredient-checkbox" data-ingredient="Patates" value="Patates"><span>Patates</span></label></li>
+      <li><label class="ingredient-option" for="ingredient-tavuk"><input type="checkbox" id="ingredient-tavuk" class="ingredient-checkbox" data-ingredient="Tavuk" value="Tavuk"><span>Tavuk</span></label></li>
+      <li><label class="ingredient-option" for="ingredient-dana-eti"><input type="checkbox" id="ingredient-dana-eti" class="ingredient-checkbox" data-ingredient="Dana eti" value="Dana eti"><span>Dana eti</span></label></li>
+      <li><label class="ingredient-option" for="ingredient-balik"><input type="checkbox" id="ingredient-balik" class="ingredient-checkbox" data-ingredient="Balık" value="Balık"><span>Balık</span></label></li>
+      <li><label class="ingredient-option" for="ingredient-yumurta"><input type="checkbox" id="ingredient-yumurta" class="ingredient-checkbox" data-ingredient="Yumurta" value="Yumurta"><span>Yumurta</span></label></li>
+      <li><label class="ingredient-option" for="ingredient-yogurt"><input type="checkbox" id="ingredient-yogurt" class="ingredient-checkbox" data-ingredient="Yoğurt" value="Yoğurt"><span>Yoğurt</span></label></li>
+      <li><label class="ingredient-option" for="ingredient-sut"><input type="checkbox" id="ingredient-sut" class="ingredient-checkbox" data-ingredient="Süt" value="Süt"><span>Süt</span></label></li>
+      <li><label class="ingredient-option" for="ingredient-sogan"><input type="checkbox" id="ingredient-sogan" class="ingredient-checkbox" data-ingredient="Soğan" value="Soğan"><span>Soğan</span></label></li>
+      <li><label class="ingredient-option" for="ingredient-sarimsak"><input type="checkbox" id="ingredient-sarimsak" class="ingredient-checkbox" data-ingredient="Sarımsak" value="Sarımsak"><span>Sarımsak</span></label></li>
+      <li><label class="ingredient-option" for="ingredient-domates"><input type="checkbox" id="ingredient-domates" class="ingredient-checkbox" data-ingredient="Domates" value="Domates"><span>Domates</span></label></li>
+      <li><label class="ingredient-option" for="ingredient-biber"><input type="checkbox" id="ingredient-biber" class="ingredient-checkbox" data-ingredient="Biber" value="Biber"><span>Biber</span></label></li>
+      <li><label class="ingredient-option" for="ingredient-salatalik"><input type="checkbox" id="ingredient-salatalik" class="ingredient-checkbox" data-ingredient="Salatalık" value="Salatalık"><span>Salatalık</span></label></li>
+      <li><label class="ingredient-option" for="ingredient-marul"><input type="checkbox" id="ingredient-marul" class="ingredient-checkbox" data-ingredient="Marul" value="Marul"><span>Marul</span></label></li>
+      <li><label class="ingredient-option" for="ingredient-zeytinyagi"><input type="checkbox" id="ingredient-zeytinyagi" class="ingredient-checkbox" data-ingredient="Zeytinyağı" value="Zeytinyağı"><span>Zeytinyağı</span></label></li>
+      <li><label class="ingredient-option" for="ingredient-limon"><input type="checkbox" id="ingredient-limon" class="ingredient-checkbox" data-ingredient="Limon" value="Limon"><span>Limon</span></label></li>
+    </ul>
+  </div>
+</section> 
+<section id="shop-list" aria-labelledby="shopping-title">
+  <h2 id="shopping-title">Alışveriş</h2>
+  <div class="ingredients-box shopping-box">
+    <ul>
+      <li>Pirinç</li>
+      <li>Bulgur</li>
+      <li>Makarna</li>
+      <li>Patates</li>
+      <li>Tavuk</li>
+      <li>Dana eti</li>
+      <li>Yumurta</li>
+      <li>Yoğurt</li>
+      <li>Soğan</li>
+      <li>Zeytinyağı</li>
+    </ul>
+  </div>
+</section>
+<section id="settings">Ayarlar</section>
+<nav id="navbar" class="navbar">
+  <a href="#main-page">Main Page</a>
+    <a href="#weekly-list">Liste</a>
+  <a href="#ing-list">Ingredients</a>
+  <a href="#shop-list">Alışveriş</a>
+  <a href="#settings">Ayarlar</a>
+</nav>
   <script type="module" src="index.js"></script>
 </body>
 </html>
