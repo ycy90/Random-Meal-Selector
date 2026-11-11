@@ -1,4 +1,4 @@
-import { meals } from "./meal.js";
+import { meals, desserts as dessert } from "./meal.js";
 
 const mainPageSection = document.getElementById("main-page");
 const weeklyListSection = document.getElementById("weekly-list");
@@ -16,6 +16,7 @@ const generateButton = document.getElementById("generate");
 const resetButton = document.getElementById("reset");
 const dessertButton = document.getElementById("dessert");
 const shoppingItemsList = document.querySelector("#shop-list .shopping-box ul");
+const dessertContainer = document.getElementById("weekly-des");
 const navigationBar = document.getElementById("navbar");
 const pageSections = [
   mainPageSection,
@@ -211,6 +212,7 @@ function renderWeeklyPlan(weeklyPlan) {
   }
 }
 
+
 generateButton.addEventListener("click", () => {
   const weeklyPlan = managingAgent();
 
@@ -244,4 +246,48 @@ window.addEventListener("hashchange", () => {
   if (pageSections.includes(targetSection)) {
     showSection(targetSection);
   }
+});
+
+
+// TATLI SEÇİMİ 
+
+dessertButton.addEventListener("click", () => {
+if (dessert.length === 0) return;
+const randomIndexDes = generateRandom(dessert); 
+const selectedDes = dessert[randomIndexDes];
+
+const dessertElement = weeklyMealTemplate.content.cloneNode(true);
+
+  dessertElement.querySelector(".weekly-meal-title").textContent =
+    selectedDes.name;
+
+  const ingredientsList = dessertElement.querySelector(
+  ".weekly-meal-ingredients"
+);
+
+if (selectedDes.ingredient.length === 0) {
+  dessertElement
+    .querySelector(".weekly-meal-ingredients-details")
+    .remove();
+} else {
+
+for (const ingredient of selectedDes.ingredient) {
+  const item = document.createElement("li");
+  item.textContent = ingredient;
+  ingredientsList.append(item);
+}}
+
+const instructionsDetails = dessertElement.querySelector(
+  ".weekly-meal-instructions-details"
+);
+ if (selectedDes.instructions) {
+    dessertElement.querySelector(".weekly-meal-instructions").textContent =
+      selectedDes.instructions;
+  } else {
+    instructionsDetails.remove();
+  }
+
+dessertContainer.replaceChildren(dessertElement);
+  showSection(weeklyListSection);
+
 });

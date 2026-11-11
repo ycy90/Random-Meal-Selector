@@ -86,6 +86,13 @@ ul {
   padding: 8px;
 }
 
+#weekly-dessert {
+  display: flex;
+  width: 80%;
+  margin: 1.5rem auto 0;
+  padding: 8px;
+}
+
 .action-buttons {
   display: flex;
   gap: 0.5rem;
@@ -221,6 +228,12 @@ ul {
   gap: 0.5rem;
 }
 
+#weekly-reset {
+  display: flex;
+  width: 80%;
+  margin: 0.5rem auto 8vh;
+}
+
 .weekly-day {
   display: flex;
   flex-direction: column;
@@ -231,6 +244,10 @@ ul {
   padding: 20px 10px;
   border: 2px solid orangered;
   border-radius: 10px;
+}
+
+.weekly-day.hidden {
+  display: none;
 }
 
 .weekly-meals {
@@ -309,7 +326,9 @@ ul {
 
 @media (max-width: 600px) {
   #weekly-list-title,
-  .weekly-day {
+  .weekly-day,
+  #weekly-dessert,
+  #weekly-reset {
     width: 94%;
   }
 }

@@ -9,7 +9,7 @@
 <body>
   <section id="main-page">
 <div class="container"> 
-  <h1>Bugün Ne Yiyoruz?</h1>
+  <h1>Ne Yesek?</h1>
 
 <form id="meal-selection-form">
 <div id="monday" class="day">
@@ -84,35 +84,41 @@
 <section id="weekly-list" class="hidden" aria-labelledby="weekly-list-title">
   <h2 id="weekly-list-title">Haftalık Liste</h2>
   <div class="weekly-list">
-    <article class="weekly-day" data-day="monday">
+    <article class="weekly-day hidden" data-day="monday">
       <h3>Pazartesi</h3>
       <div class="weekly-meals" id="monday-meals"></div>
     </article>
-    <article class="weekly-day" data-day="tuesday">
+    <article class="weekly-day hidden" data-day="tuesday">
       <h3>Salı</h3>
       <div class="weekly-meals" id="tuesday-meals"></div>
     </article>
-    <article class="weekly-day" data-day="wednesday">
+    <article class="weekly-day hidden" data-day="wednesday">
       <h3>Çarşamba</h3>
       <div class="weekly-meals" id="wednesday-meals"></div>
     </article>
-    <article class="weekly-day" data-day="thursday">
+    <article class="weekly-day hidden" data-day="thursday">
       <h3>Perşembe</h3>
       <div class="weekly-meals" id="thursday-meals"></div>
     </article>
-    <article class="weekly-day" data-day="friday">
+    <article class="weekly-day hidden" data-day="friday">
       <h3>Cuma</h3>
       <div class="weekly-meals" id="friday-meals"></div>
     </article>
-    <article class="weekly-day" data-day="saturday">
+    <article class="weekly-day hidden" data-day="saturday">
       <h3>Cumartesi</h3>
       <div class="weekly-meals" id="saturday-meals"></div>
     </article>
-    <article class="weekly-day" data-day="sunday">
+    <article class="weekly-day hidden" data-day="sunday">
       <h3>Pazar</h3>
       <div class="weekly-meals" id="sunday-meals"></div>
     </article>
+     <article class="weekly-des hidden">
+      <h3>Haftalık Tatlı</h3>
+      <div class="weekly-meals" id="weekly-des"></div>
+    </article>
   </div>
+  <button type="button" id="weekly-dessert" class="btn hidden">Haftalık Tatlı Seçimi</button>
+  <button type="button" class="btn" id="weekly-reset">Sıfırla</button>
 
   <template id="weekly-meal-template">
     <article class="weekly-meal">

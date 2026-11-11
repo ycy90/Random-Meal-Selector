@@ -191,61 +191,77 @@ export const meals = [
 // },
 // ]
 
-// export const desserts = [
-//     {id: 1,
-//   name: "",
-//   ingredient: [],
-//   instructions: "",
-//   role: "",
-//   category: "",
-//   image: ""
-// },
-//   {id: 1,
-//   name: "",
-//   ingredient: [],
-//   instructions: "",
-//   role: "",
-//   category: "",
-//   image: ""
-// },
-//   {id: 1,
-//   name: "",
-//   ingredient: [],
-//   instructions: "",
-//   role: "",
-//   category: "",
-//   image: ""
-// },
-//   {id: 1,
-//   name: "",
-//   ingredient: [],
-//   instructions: "",
-//   role: "",
-//   category: "",
-//   image: ""
-// },
-//   {id: 1,
-//   name: "",
-//   ingredient: [],
-//   instructions: "",
-//   role: "",
-//   category: "",
-//   image: ""
-// },
-//   {id: 1,
-//   name: "",
-//   ingredient: [],
-//   instructions: "",
-//   role: "",
-//   category: "",
-//   image: ""
-// },
-//   {id: 1,
-//   name: "",
-//   ingredient: [],
-//   instructions: "",
-//   role: "",
-//   category: "",
-//   image: ""
-// }
-// ]
+export const desserts = [
+  {
+    id: 1,
+    name: "Havuçlu Kek",
+    ingredient: ["Havuç", "Un", "Yumurta", "Şeker", "Sıvı yağ", "Tarçın", "Kabartma tozu"],
+    instructions: "Yumurtayı şekerle çırpın. Rendelenmiş havuç ve diğer malzemeleri ekleyip karıştırın. Kalıba dökün ve 180°C fırında yaklaşık 35 dakika pişirin.",
+    role: ["dessert"],
+    category: ["carbohydrate"],
+    image: ""
+  },
+  {
+    id: 2,
+    name: "Sütlaç",
+    ingredient: ["Süt", "Pirinç", "Şeker", "Su", "Tarçın"],
+    instructions: "Pirinci suda yumuşayana kadar pişirin. Süt ve şekeri ekleyip kıvam alana kadar kaynatın. Kaselere paylaştırıp soğuk servis edin.",
+    role: ["dessert"],
+    category: ["carbohydrate"],
+    image: ""
+  },
+  {
+    id: 3,
+    name: "Brownie",
+    ingredient: ["Bitter çikolata", "Tereyağı", "Yumurta", "Şeker", "Un", "Kakao"],
+    instructions: "Çikolata ve tereyağını eritin. Yumurta ve şekeri çırpıp çikolatayla karıştırın; un ve kakaoyu ekleyin. 180°C fırında yaklaşık 20 dakika pişirin.",
+    role: ["dessert"],
+    category: ["carbohydrate"],
+    image: ""
+  },
+  {
+    id: 4,
+    name: "Elmalı Crumble",
+    ingredient: ["Elma", "Un", "Yulaf", "Tereyağı", "Şeker", "Tarçın"],
+    instructions: "Doğranmış elmaları tarçınla fırın kabına alın. Un, yulaf, tereyağı ve şekeri ufalayarak üstüne serpin. 180°C fırında üzeri kızarana kadar pişirin.",
+    role: ["dessert"],
+    category: ["carbohydrate"],
+    image: ""
+  },
+  {
+    id: 5,
+    name: "İrmik Helvası",
+    ingredient: ["İrmik", "Tereyağı", "Şeker", "Süt", "Su"],
+    instructions: "İrmiği tereyağında kokusu çıkana kadar kavurun. Süt, su ve şekeri ekleyip karıştırın. Suyunu çekince ocaktan alıp dinlendirin.",
+    role: ["dessert"],
+    category: ["carbohydrate"],
+    image: ""
+  },
+  {
+    id: 6,
+    name: "Muzlu Puding",
+    ingredient: ["Muz", "Süt", "Şeker", "Mısır nişastası", "Vanilin"],
+    instructions: "Süt, şeker ve nişastayı tencerede karıştırarak koyulaşana kadar pişirin. Vanilin ekleyin, kaselere muz dilimleriyle birlikte paylaştırıp soğutun.",
+    role: ["dessert"],
+    category: ["carbohydrate"],
+    image: ""
+  },
+  {
+    id: 7,
+    name: "Pankek",
+    ingredient: ["Un", "Süt", "Yumurta", "Şeker", "Kabartma tozu"],
+    instructions: "Tüm malzemeleri pürüzsüz olana kadar çırpın. Hamurdan küçük porsiyonlar alıp yağlanmış tavada iki tarafını da pişirin.",
+    role: ["dessert"],
+    category: ["carbohydrate"],
+    image: ""
+  },
+  {
+    id: 8,
+    name: "Magnolia",
+    ingredient: ["Süt", "Un", "Şeker", "Bisküvi", "Muz", "Vanilin"],
+    instructions: "Süt, un ve şekeri karıştırarak koyulaşana kadar pişirin; vanilin ekleyip soğutun. Bardaklara bisküvi kırıntısı ve muzla kat kat doldurun.",
+    role: ["dessert"],
+    category: ["carbohydrate"],
+    image: ""
+  }
+];
