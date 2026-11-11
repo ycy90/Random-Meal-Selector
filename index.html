@@ -70,17 +70,18 @@
   
 </div>
 </form>
- <button type="button" id="dessert" class="btn">Haftalık Tatlı Seçimi</button>
+
  <div class="action-buttons">
    <button type="button" class="btn" id="generate">Seçim Yap</button>
    <button type="reset" form="meal-selection-form" class="btn" id="reset">Sıfırla</button>
  </div>
+  <button type="button" id="dessert" class="btn">Haftalık Tatlı Seçimi</button>
   </div>
 </section>
 
 
 
-<section id="weekly-list" aria-labelledby="weekly-list-title">
+<section id="weekly-list" class="hidden" aria-labelledby="weekly-list-title">
   <h2 id="weekly-list-title">Haftalık Liste</h2>
   <div class="weekly-list">
     <article class="weekly-day" data-day="monday">
@@ -127,50 +128,9 @@
     </article>
   </template>
 </section>
-<section id="ing-list" aria-labelledby="ingredients-title">
-  <h2 id="ingredients-title">Ingredients</h2>
-  <div class="ingredients-box">
-    <ul class="ingredient-options">
-      <li><label class="ingredient-option" for="ingredient-pirinc"><input type="checkbox" id="ingredient-pirinc" class="ingredient-checkbox" data-ingredient="Pirinç" value="Pirinç"><span>Pirinç</span></label></li>
-      <li><label class="ingredient-option" for="ingredient-bulgur"><input type="checkbox" id="ingredient-bulgur" class="ingredient-checkbox" data-ingredient="Bulgur" value="Bulgur"><span>Bulgur</span></label></li>
-      <li><label class="ingredient-option" for="ingredient-makarna"><input type="checkbox" id="ingredient-makarna" class="ingredient-checkbox" data-ingredient="Makarna" value="Makarna"><span>Makarna</span></label></li>
-      <li><label class="ingredient-option" for="ingredient-un"><input type="checkbox" id="ingredient-un" class="ingredient-checkbox" data-ingredient="Un" value="Un"><span>Un</span></label></li>
-      <li><label class="ingredient-option" for="ingredient-patates"><input type="checkbox" id="ingredient-patates" class="ingredient-checkbox" data-ingredient="Patates" value="Patates"><span>Patates</span></label></li>
-      <li><label class="ingredient-option" for="ingredient-tavuk"><input type="checkbox" id="ingredient-tavuk" class="ingredient-checkbox" data-ingredient="Tavuk" value="Tavuk"><span>Tavuk</span></label></li>
-      <li><label class="ingredient-option" for="ingredient-dana-eti"><input type="checkbox" id="ingredient-dana-eti" class="ingredient-checkbox" data-ingredient="Dana eti" value="Dana eti"><span>Dana eti</span></label></li>
-      <li><label class="ingredient-option" for="ingredient-balik"><input type="checkbox" id="ingredient-balik" class="ingredient-checkbox" data-ingredient="Balık" value="Balık"><span>Balık</span></label></li>
-      <li><label class="ingredient-option" for="ingredient-yumurta"><input type="checkbox" id="ingredient-yumurta" class="ingredient-checkbox" data-ingredient="Yumurta" value="Yumurta"><span>Yumurta</span></label></li>
-      <li><label class="ingredient-option" for="ingredient-yogurt"><input type="checkbox" id="ingredient-yogurt" class="ingredient-checkbox" data-ingredient="Yoğurt" value="Yoğurt"><span>Yoğurt</span></label></li>
-      <li><label class="ingredient-option" for="ingredient-sut"><input type="checkbox" id="ingredient-sut" class="ingredient-checkbox" data-ingredient="Süt" value="Süt"><span>Süt</span></label></li>
-      <li><label class="ingredient-option" for="ingredient-sogan"><input type="checkbox" id="ingredient-sogan" class="ingredient-checkbox" data-ingredient="Soğan" value="Soğan"><span>Soğan</span></label></li>
-      <li><label class="ingredient-option" for="ingredient-sarimsak"><input type="checkbox" id="ingredient-sarimsak" class="ingredient-checkbox" data-ingredient="Sarımsak" value="Sarımsak"><span>Sarımsak</span></label></li>
-      <li><label class="ingredient-option" for="ingredient-domates"><input type="checkbox" id="ingredient-domates" class="ingredient-checkbox" data-ingredient="Domates" value="Domates"><span>Domates</span></label></li>
-      <li><label class="ingredient-option" for="ingredient-biber"><input type="checkbox" id="ingredient-biber" class="ingredient-checkbox" data-ingredient="Biber" value="Biber"><span>Biber</span></label></li>
-      <li><label class="ingredient-option" for="ingredient-salatalik"><input type="checkbox" id="ingredient-salatalik" class="ingredient-checkbox" data-ingredient="Salatalık" value="Salatalık"><span>Salatalık</span></label></li>
-      <li><label class="ingredient-option" for="ingredient-marul"><input type="checkbox" id="ingredient-marul" class="ingredient-checkbox" data-ingredient="Marul" value="Marul"><span>Marul</span></label></li>
-      <li><label class="ingredient-option" for="ingredient-zeytinyagi"><input type="checkbox" id="ingredient-zeytinyagi" class="ingredient-checkbox" data-ingredient="Zeytinyağı" value="Zeytinyağı"><span>Zeytinyağı</span></label></li>
-      <li><label class="ingredient-option" for="ingredient-limon"><input type="checkbox" id="ingredient-limon" class="ingredient-checkbox" data-ingredient="Limon" value="Limon"><span>Limon</span></label></li>
-    </ul>
-  </div>
-</section> 
-<section id="shop-list" aria-labelledby="shopping-title">
-  <h2 id="shopping-title">Alışveriş</h2>
-  <div class="ingredients-box shopping-box">
-    <ul>
-      <li>Pirinç</li>
-      <li>Bulgur</li>
-      <li>Makarna</li>
-      <li>Patates</li>
-      <li>Tavuk</li>
-      <li>Dana eti</li>
-      <li>Yumurta</li>
-      <li>Yoğurt</li>
-      <li>Soğan</li>
-      <li>Zeytinyağı</li>
-    </ul>
-  </div>
-</section>
-<section id="settings">Ayarlar</section>
+<section id="ing-list" class="hidden" aria-label="Ingredients"></section>
+<section id="shop-list" class="hidden" aria-label="Alışveriş"></section>
+<section id="settings" class="hidden" aria-label="Ayarlar"></section>
 <nav id="navbar" class="navbar">
   <a href="#main-page">Main Page</a>
     <a href="#weekly-list">Liste</a>
