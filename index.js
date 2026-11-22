@@ -7,14 +7,23 @@ const shoppingSection = document.getElementById("shop-list");
 const settingsSection = document.getElementById("settings");
 
 const dayElements = document.querySelectorAll(".day");
+const weeklyDayCards = document.querySelectorAll(".weekly-day");
+const weeklyDessertSection = document.querySelector(".weekly-des");
 const courseOptions = document.querySelectorAll(".course-radio");
-const weeklyMealContainers = document.querySelectorAll(".weekly-meals");
+const weeklyMealContainers = document.querySelectorAll(
+  "#weekly-list .weekly-day .weekly-meals"
+);
+
+const manuelSelection = document.getElementById("manuel-selection-button");
+const manuelSelectionOptions = document.getElementById("manuel-selection-options");
 const weeklyMealTemplate = document.getElementById("weekly-meal-template");
 const ingredientCheckboxes = document.querySelectorAll(".ingredient-checkbox");
 
 const generateButton = document.getElementById("generate");
 const resetButton = document.getElementById("reset");
+const weeklyResetButton = document.getElementById("weekly-reset");
 const dessertButton = document.getElementById("dessert");
+const weeklyDessertButton = document.getElementById("weekly-dessert");
 const shoppingItemsList = document.querySelector("#shop-list .shopping-box ul");
 const dessertContainer = document.getElementById("weekly-des");
 const navigationBar = document.getElementById("navbar");
@@ -213,6 +222,10 @@ function renderWeeklyPlan(weeklyPlan) {
 }
 
 
+manuelSelection.addEventListener("click", ()=> {
+manuelSelectionOptions.classList.toggle("hidden");
+})
+
 generateButton.addEventListener("click", () => {
   const weeklyPlan = managingAgent();
 
@@ -224,8 +237,23 @@ generateButton.addEventListener("click", () => {
   }
 
   renderWeeklyPlan(weeklyPlan);
+  weeklyDayCards.forEach(dayCard => dayCard.classList.remove("hidden"));
+  weeklyDessertSection.classList.add("hidden");
+  weeklyDessertButton.classList.remove("hidden");
   showSection(weeklyListSection);
   weeklyListSection.scrollIntoView({ behavior: "smooth" });
+});
+
+weeklyResetButton.addEventListener("click", () => {
+  courseOptions.forEach(option => {
+    option.checked = false;
+  });
+
+  weeklyDayCards.forEach(dayCard => dayCard.classList.add("hidden"));
+  weeklyDessertSection.classList.add("hidden");
+  weeklyDessertButton.classList.add("hidden");
+  showSection(mainPageSection);
+  mainPageSection.scrollIntoView({ behavior: "smooth" });
 });
 
 navigationBar.addEventListener("click", event => {
@@ -249,45 +277,54 @@ window.addEventListener("hashchange", () => {
 });
 
 
-// TATLI SEÇİMİ 
+// TATLI SEÇİMİ
 
-dessertButton.addEventListener("click", () => {
-if (dessert.length === 0) return;
-const randomIndexDes = generateRandom(dessert); 
-const selectedDes = dessert[randomIndexDes];
+function renderDessert() {
+  if (dessert.length === 0) return;
 
-const dessertElement = weeklyMealTemplate.content.cloneNode(true);
+  const selectedDes = dessert[generateRandom(dessert)];
+  const dessertElement = weeklyMealTemplate.content.cloneNode(true);
 
   dessertElement.querySelector(".weekly-meal-title").textContent =
     selectedDes.name;
 
   const ingredientsList = dessertElement.querySelector(
-  ".weekly-meal-ingredients"
-);
+    ".weekly-meal-ingredients"
+  );
 
-if (selectedDes.ingredient.length === 0) {
-  dessertElement
-    .querySelector(".weekly-meal-ingredients-details")
-    .remove();
-} else {
+  if (selectedDes.ingredient.length === 0) {
+    dessertElement
+      .querySelector(".weekly-meal-ingredients-details")
+      .remove();
+  } else {
+    for (const ingredient of selectedDes.ingredient) {
+      const item = document.createElement("li");
+      item.textContent = ingredient;
+      ingredientsList.append(item);
+    }
+  }
 
-for (const ingredient of selectedDes.ingredient) {
-  const item = document.createElement("li");
-  item.textContent = ingredient;
-  ingredientsList.append(item);
-}}
+  const instructionsDetails = dessertElement.querySelector(
+    ".weekly-meal-instructions-details"
+  );
 
-const instructionsDetails = dessertElement.querySelector(
-  ".weekly-meal-instructions-details"
-);
- if (selectedDes.instructions) {
+  if (selectedDes.instructions) {
     dessertElement.querySelector(".weekly-meal-instructions").textContent =
       selectedDes.instructions;
   } else {
     instructionsDetails.remove();
   }
 
-dessertContainer.replaceChildren(dessertElement);
-  showSection(weeklyListSection);
+  dessertContainer.replaceChildren(dessertElement);
+  weeklyDessertSection.classList.remove("hidden");
+}
 
+dessertButton.addEventListener("click", () => {
+  weeklyDayCards.forEach(dayCard => dayCard.classList.add("hidden"));
+  renderDessert();
+  weeklyDessertButton.classList.remove("hidden");
+  showSection(weeklyListSection);
+  weeklyListSection.scrollIntoView({ behavior: "smooth" });
 });
+
+weeklyDessertButton.addEventListener("click", renderDessert);

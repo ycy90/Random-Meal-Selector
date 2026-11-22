@@ -11,6 +11,27 @@
 <div class="container"> 
   <h1>Ne Yesek?</h1>
 
+  <div class="selection-container">
+<div class="selection">
+  <button class="selection-button">Günlük Seçim</button>
+</div>
+<div class="selection">
+  <button class="selection-button">Hafta İçi</button>
+</div>
+<div class="selection">
+  <button class="selection-button">Hafta Sonu</button>
+</div>
+<div class="selection">
+  <button id="dessert" class="selection-button">Tatlı Seçimi</button>
+</div>
+<div class="selection">
+  <button id="manuel-selection-button" class="selection-button">Günleri Kendin seç</button>
+</div>
+</div>
+</section>
+
+
+<section id="manuel-selection-options" class="manuel-selection hidden">
 <form id="meal-selection-form">
 <div id="monday" class="day">
   <p>Pazartesi</p> <div class="btn-group"><input type="radio" id="twoc-mon" name="mon-courses" value="2" class="course-radio">
@@ -75,7 +96,6 @@
    <button type="button" class="btn" id="generate">Seçim Yap</button>
    <button type="reset" form="meal-selection-form" class="btn" id="reset">Sıfırla</button>
  </div>
-  <button type="button" id="dessert" class="btn">Haftalık Tatlı Seçimi</button>
   </div>
 </section>
 

@@ -1,4 +1,4 @@
-# Yemek Seçim Kuralları
+ ## Kurallar
 
 ## Haftalık seçim
 - Plan Pazartesi'den Pazar'a sırayla oluşturulur.
@@ -9,19 +9,29 @@
 - Daha önceki günlerde seçilmiş yemeklerin kullanım sayıları sonraki günlerin aday havuzunu etkiler.
 - Seçim, yalnızca o gün için geçerli olan adaylar arasından rastgele yapılır.
 
+## Seçim modları
+- Kullanıcı haftalık seçimleri bir ön tanımlı modla veya manuel olarak belirleyebilir.
+- Ön tanımlı mod seçildiğinde her günün menü tercihi moda göre ayarlanır:
+- Manuel seçimde kullanıcı her gün için 2'li menü, 3'lü menü veya seçim yok tercihini ayrı ayrı belirler.
+- Hangi mod kullanılırsa kullanılsın, yemekler haftalık seçim ve tekrar sınırı kurallarına göre oluşturulur.
+
 ## Haftalık tekrar sınırları
 - `main` rolündeki yemek haftada en fazla **1 kez** seçilebilir.
 - Yalnızca `helper` rolündeki yemek haftada en fazla **2 kez** seçilebilir.
-- Her yemek seçildiğinde kullanım sayacı artırılır. Sınırına ulaşan yemek sonraki seçimlerde aday olamaz.
-- Yeni bir haftalık plan oluşturulurken kullanım sayaçları sıfırdan başlatılır; `meals` kaynağındaki nesneler değiştirilmez.
+- Yeni bir haftalık plan oluşturulurken kullanım sayaçları sıfırdan başlatılır.
 
 ## Yemek nesnesindeki boolean alanları
 - `canCombine`: Yemeğin aynı menüde başka bir yemekle kombinasyona girmesine izin verir.
 - `canHaveSide`: Yemeğin yanına ayrıca bir yardımcı/yan yemek eklenmesine izin verir.
 - `canSA` (*can stand alone*): Main yemeğin tek başına seçilebilmesine izin verir. Bu özel durum hem 2 hem 3 seçimi için geçerlidir; `true` ise helper veya side eklenmez.
-- `side` rolü tek başına kullanılır; side yemeğine ikinci bir rol atanmaz.
 - Bu alanlar `false` ise ilgili kombinasyon veya tek başına seçim yapılmaz.
 
-## Henüz kesinleşmemiş yemek kuralları
-- Hem `main` hem `helper` rolü olan yemeklerin tekrar sınırında hangi rol üzerinden sayılacağı henüz belirlenmedi.
-- Geçerli kombinasyon kalmadığında planın nasıl ele alınacağı henüz belirlenmedi.
+## Malzeme ve alışveriş listesi
+- Haftalık planda seçilen yemeklerin malzemeleri ayrı bir Malzemeler ekranında gösterilir.
+- Seçilen yemeklerde aynı malzeme birden fazla kez geçiyorsa tek satırda birleştirilir; miktarları toplanır.
+- Kullanıcının eksik olduğunu belirlediği malzemeye Malzemeler ekranında tıklaması, o malzemeyi Alışveriş listesine ekler.
+- Alışverişi tamamlanan malzeme listeden kaldırılır.
+
+
+
+**** Tüm kurallar ve tasarım şimdilik bu şekilde ama aklıma yeni ekleyecek bir şey gelirse ekleyebilirim.
