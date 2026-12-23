@@ -1,36 +1,48 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="tr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+  <title>Ne Yesek?</title>
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
+  <header class="site-header">
+    <a class="brand" href="#main-page" aria-label="Ne Yesek? Ana sayfa">
+      <span class="icon-slot brand-icon" aria-hidden="true"></span>
+      <span>Ne Yesek?</span>
+    </a>
+    <nav id="navbar" class="navbar" aria-label="Ana gezinme">
+      <a href="#main-page"><span class="icon-slot nav-icon" aria-hidden="true"></span><span>Ana Sayfa</span></a>
+      <a href="#ing-list-container"><span class="icon-slot nav-icon" aria-hidden="true"></span><span>Malzemeler</span></a>
+      <a href="#shop-list"><span class="icon-slot nav-icon" aria-hidden="true"></span><span>Alışveriş</span></a>
+      <a href="#settings"><span class="icon-slot nav-icon" aria-hidden="true"></span><span>Ayarlar</span></a>
+    </nav>
+  </header>
   <section id="main-page">
-<div class="container"> 
-  <h1>Ne Yesek?</h1>
-
-  <div class="selection-container">
-<div class="selection">
-  <button class="selection-button">Günlük Seçim</button>
-</div>
-<div class="selection">
-  <button class="selection-button">Hafta İçi</button>
-</div>
-<div class="selection">
-  <button class="selection-button">Hafta Sonu</button>
-</div>
-<div class="selection">
-  <button id="dessert" class="selection-button">Tatlı Seçimi</button>
-</div>
-<div class="selection">
-  <button id="manuel-selection-button" class="selection-button">Günleri Kendin seç</button>
-</div>
-</div>
-</section>
-
-
+    <div class="container">
+      <div class="home-layout">
+        <div class="home-intro">
+          <h1 class="mobile-home-title">Ne Yesek?</h1>
+          <h1 class="desktop-home-title">Bugün Ne Yesek?</h1>
+          <p class="home-lead">Karar veremediğin anlarda tek tıkla günün yemeğini, tatlısını veya haftalık menünü belirle.</p>
+          <div class="selection-container">
+            <div class="selection">
+              <span class="icon-slot selection-icon" aria-hidden="true"></span>
+              <div class="selection-copy"><h2>Günlük Seçim</h2><p>Akşam yemeği için tek tıkla rastgele bir menü önerisi al.</p></div>
+              <button id="daily-choice" class="selection-button" aria-label="Günlük seçim yap"><span class="mobile-button-label">Günlük Seçim</span><span class="icon-slot selection-action-icon" aria-hidden="true"></span></button>
+            </div>
+            <div class="selection">
+              <span class="icon-slot selection-icon" aria-hidden="true"></span>
+              <div class="selection-copy"><h2>Tatlı Seçimi</h2><p>Bugün için rastgele bir tatlı seç.</p></div>
+              <button id="dessert" class="selection-button" aria-label="Tatlı seç"><span class="mobile-button-label">Tatlı Seçimi</span><span class="icon-slot selection-action-icon" aria-hidden="true"></span></button>
+            </div>
+            <div class="selection">
+              <span class="icon-slot selection-icon" aria-hidden="true"></span>
+              <div class="selection-copy"><h2>Günleri Kendin Seç</h2><p>Haftanın belirlediğin günleri için dengeli menü planı oluştur.</p></div>
+              <button id="manuel-selection-button" class="selection-button">Günleri Kendin seç<span class="icon-slot selection-action-icon" aria-hidden="true"></span></button>
+            </div>
+          </div>
 <section id="manuel-selection-options" class="manuel-selection hidden">
 <form id="meal-selection-form">
 <div id="monday" class="day">
@@ -93,44 +105,72 @@
 </form>
 
  <div class="action-buttons">
-   <button type="button" class="btn" id="generate">Seçim Yap</button>
+   <button type="button" class="btn" id="manuel-choice">Seçim Yap</button>
    <button type="reset" form="meal-selection-form" class="btn" id="reset">Sıfırla</button>
  </div>
+  </div>
+</section>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+<section id="daily-result-section" class="hidden">
+  <div id="daily-result" class="weekly-meals"></div>
+  <div class="daily-btn-group">
+    <button id="reset-daily-choice" class="btn">Sıfırla</button>
   </div>
 </section>
 
 
 
 <section id="weekly-list" class="hidden" aria-labelledby="weekly-list-title">
-  <h2 id="weekly-list-title">Haftalık Liste</h2>
+  <h2 id="weekly-list-title" class="hidden">Haftalık Liste</h2>
   <div class="weekly-list">
     <article class="weekly-day hidden" data-day="monday">
-      <h3>Pazartesi</h3>
-      <div class="weekly-meals" id="monday-meals"></div>
+      <details class="weekly-day-accordion">
+        <summary>Pazartesi</summary>
+        <div class="weekly-meals" id="monday-meals"></div>
+      </details>
     </article>
     <article class="weekly-day hidden" data-day="tuesday">
-      <h3>Salı</h3>
-      <div class="weekly-meals" id="tuesday-meals"></div>
+      <details class="weekly-day-accordion">
+        <summary>Salı</summary>
+        <div class="weekly-meals" id="tuesday-meals"></div>
+      </details>
     </article>
     <article class="weekly-day hidden" data-day="wednesday">
-      <h3>Çarşamba</h3>
-      <div class="weekly-meals" id="wednesday-meals"></div>
+      <details class="weekly-day-accordion">
+        <summary>Çarşamba</summary>
+        <div class="weekly-meals" id="wednesday-meals"></div>
+      </details>
     </article>
     <article class="weekly-day hidden" data-day="thursday">
-      <h3>Perşembe</h3>
-      <div class="weekly-meals" id="thursday-meals"></div>
+      <details class="weekly-day-accordion">
+        <summary>Perşembe</summary>
+        <div class="weekly-meals" id="thursday-meals"></div>
+      </details>
     </article>
     <article class="weekly-day hidden" data-day="friday">
-      <h3>Cuma</h3>
-      <div class="weekly-meals" id="friday-meals"></div>
+      <details class="weekly-day-accordion">
+        <summary>Cuma</summary>
+        <div class="weekly-meals" id="friday-meals"></div>
+      </details>
     </article>
     <article class="weekly-day hidden" data-day="saturday">
-      <h3>Cumartesi</h3>
-      <div class="weekly-meals" id="saturday-meals"></div>
+      <details class="weekly-day-accordion">
+        <summary>Cumartesi</summary>
+        <div class="weekly-meals" id="saturday-meals"></div>
+      </details>
     </article>
     <article class="weekly-day hidden" data-day="sunday">
-      <h3>Pazar</h3>
-      <div class="weekly-meals" id="sunday-meals"></div>
+      <details class="weekly-day-accordion">
+        <summary>Pazar</summary>
+        <div class="weekly-meals" id="sunday-meals"></div>
+      </details>
     </article>
      <article class="weekly-des hidden">
       <h3>Haftalık Tatlı</h3>
@@ -138,32 +178,30 @@
     </article>
   </div>
   <button type="button" id="weekly-dessert" class="btn hidden">Haftalık Tatlı Seçimi</button>
-  <button type="button" class="btn" id="weekly-reset">Sıfırla</button>
+  <button type="button" class="btn hidden" id="weekly-reset">Sıfırla</button>
 
   <template id="weekly-meal-template">
     <article class="weekly-meal">
+      <div class="weekly-meal-image-slot"><img class="weekly-meal-image" alt="" hidden></div>
       <h4 class="weekly-meal-title"></h4>
       <details class="weekly-meal-ingredients-details">
-        <summary>Ingredients</summary>
+        <summary>Malzemeler</summary>
         <ul class="weekly-meal-ingredients"></ul>
       </details>
       <details class="weekly-meal-instructions-details">
-        <summary>Instructions</summary>
+        <summary>Tarif</summary>
         <p class="weekly-meal-instructions"></p>
       </details>
     </article>
   </template>
 </section>
-<section id="ing-list" class="hidden" aria-label="Ingredients"></section>
-<section id="shop-list" class="hidden" aria-label="Alışveriş"></section>
+<section id="ing-list-container" class="hidden" aria-label="Ingredients">
+  <ul id="ing-list"></ul>
+</section>
+<section id="shop-list-container" class="hidden" aria-label="Alışveriş">
+  <ul id="shop-list"></ul>
+</section>
 <section id="settings" class="hidden" aria-label="Ayarlar"></section>
-<nav id="navbar" class="navbar">
-  <a href="#main-page">Main Page</a>
-    <a href="#weekly-list">Liste</a>
-  <a href="#ing-list">Ingredients</a>
-  <a href="#shop-list">Alışveriş</a>
-  <a href="#settings">Ayarlar</a>
-</nav>
   <script type="module" src="index.js"></script>
 </body>
 </html>

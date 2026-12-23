@@ -1,45 +1,86 @@
+// MEAL DATA
+
 import { meals, desserts as dessert } from "./meal.js";
+
+// APP NAVIGATION AGENTS AND COMPONENTS
 
 const mainPageSection = document.getElementById("main-page");
 const weeklyListSection = document.getElementById("weekly-list");
-const ingredientsSection = document.getElementById("ing-list");
+const weeklyListTitle = document.getElementById("weekly-list-title");
+const ingredientsSection = document.getElementById("ing-list-container");
 const shoppingSection = document.getElementById("shop-list");
 const settingsSection = document.getElementById("settings");
+const dailyResultSection = document.getElementById("daily-result-section");
+const resultSections = [dailyResultSection, weeklyListSection];
+const navigationBar = document.getElementById("navbar");
+const pageSections = [
+  mainPageSection,
+  ingredientsSection,
+  shoppingSection,
+  settingsSection,
+];
+
+function showSection(sectionToShow) {
+  document.body.classList.remove(
+    "has-weekly-results",
+    "has-daily-results",
+    "has-dessert-results",
+  );
+  for (const section of pageSections) {
+    section.classList.toggle("hidden", section !== sectionToShow);
+  }
+  resultSections.forEach((section) => section.classList.add("hidden"));
+}
+
+function showMainWithResults(resultSection, layoutClass) {
+  for (const section of pageSections) {
+    section.classList.toggle("hidden", section !== mainPageSection);
+  }
+
+  resultSections.forEach((section) => {
+    section.classList.toggle("hidden", section !== resultSection);
+  });
+
+  document.body.classList.remove(
+    "has-weekly-results",
+    "has-daily-results",
+    "has-dessert-results",
+  );
+  document.body.classList.add(layoutClass);
+  window.scrollTo(0, 0);
+}
+
+navigationBar.addEventListener("click", (event) => {
+  const link = event.target.closest?.("a[href^='#']");
+  if (!link) return;
+
+  const targetSection = document.getElementById(
+    link.getAttribute("href").slice(1),
+  );
+  if (pageSections.includes(targetSection)) {
+    showSection(targetSection);
+  }
+});
+
+window.addEventListener("hashchange", () => {
+  const targetSection = window.location.hash
+    ? document.getElementById(window.location.hash.slice(1))
+    : mainPageSection;
+
+  if (pageSections.includes(targetSection)) {
+    showSection(targetSection);
+  }
+});
+
+// CHOOSING ALGORITHM FUNCTIONS
 
 const dayElements = document.querySelectorAll(".day");
 const weeklyDayCards = document.querySelectorAll(".weekly-day");
 const weeklyDessertSection = document.querySelector(".weekly-des");
 const courseOptions = document.querySelectorAll(".course-radio");
 const weeklyMealContainers = document.querySelectorAll(
-  "#weekly-list .weekly-day .weekly-meals"
+  "#weekly-list .weekly-day .weekly-meals",
 );
-
-const manuelSelection = document.getElementById("manuel-selection-button");
-const manuelSelectionOptions = document.getElementById("manuel-selection-options");
-const weeklyMealTemplate = document.getElementById("weekly-meal-template");
-const ingredientCheckboxes = document.querySelectorAll(".ingredient-checkbox");
-
-const generateButton = document.getElementById("generate");
-const resetButton = document.getElementById("reset");
-const weeklyResetButton = document.getElementById("weekly-reset");
-const dessertButton = document.getElementById("dessert");
-const weeklyDessertButton = document.getElementById("weekly-dessert");
-const shoppingItemsList = document.querySelector("#shop-list .shopping-box ul");
-const dessertContainer = document.getElementById("weekly-des");
-const navigationBar = document.getElementById("navbar");
-const pageSections = [
-  mainPageSection,
-  weeklyListSection,
-  ingredientsSection,
-  shoppingSection,
-  settingsSection
-];
-
-function showSection(sectionToShow) {
-  for (const section of pageSections) {
-    section.classList.toggle("hidden", section !== sectionToShow);
-  }
-}
 
 function generateRandom(options) {
   return Math.floor(Math.random() * options.length);
@@ -55,7 +96,7 @@ function twoCourse(mainOptions, helperOptions) {
   }
 
   const eligibleHelpers = helperOptions.filter(
-    meal => meal.id !== selectedMain.id
+    (meal) => meal.id !== selectedMain.id,
   );
 
   if (eligibleHelpers.length === 0) return null;
@@ -77,7 +118,7 @@ function threeCourse(mainOptions, helperOptions, sideOptions) {
   if (!selectedMain.canHaveSide) return null;
 
   const eligibleHelpers = helperOptions.filter(
-    meal => meal.id !== selectedMain.id
+    (meal) => meal.id !== selectedMain.id,
   );
 
   if (eligibleHelpers.length === 0 || sideOptions.length === 0) return null;
@@ -91,6 +132,25 @@ function threeCourse(mainOptions, helperOptions, sideOptions) {
 function noSelection() {
   return [];
 }
+
+function setMealImage(mealElement, meal) {
+  const image = mealElement.querySelector(".weekly-meal-image");
+  if (!meal.image) return;
+
+  image.src = meal.image;
+  image.alt = meal.name;
+  image.hidden = false;
+}
+
+// MANUEL CHOICE AGENTS
+
+const manuelSelection = document.getElementById("manuel-selection-button");
+const manuelSelectionOptions = document.getElementById(
+  "manuel-selection-options",
+);
+const weeklyMealTemplate = document.getElementById("weekly-meal-template");
+const manuelChoice = document.getElementById("manuel-choice");
+const weeklyResetButton = document.getElementById("weekly-reset");
 
 function managingAgent(mealList = meals, days = dayElements) {
   const weeklyPlan = {};
@@ -120,31 +180,31 @@ function managingAgent(mealList = meals, days = dayElements) {
     }
 
     const availableMeals = mealList.filter(isAvailable);
-    const mainOptions = availableMeals.filter(meal =>
-      meal.role.includes("main")
+    const mainOptions = availableMeals.filter((meal) =>
+      meal.role.includes("main"),
     );
-    const helperOptions = availableMeals.filter(meal =>
-      meal.role.includes("helper")
+    const helperOptions = availableMeals.filter((meal) =>
+      meal.role.includes("helper"),
     );
-    const sideOptions = availableMeals.filter(meal =>
-      meal.role.includes("side")
+    const sideOptions = availableMeals.filter((meal) =>
+      meal.role.includes("side"),
     );
 
     let dayMenu;
 
     if (choice === "2") {
       const eligibleMains = mainOptions.filter(
-        meal =>
-          meal.canSA || helperOptions.some(helper => helper.id !== meal.id)
+        (meal) =>
+          meal.canSA || helperOptions.some((helper) => helper.id !== meal.id),
       );
       dayMenu = twoCourse(eligibleMains, helperOptions);
     } else if (choice === "3") {
       const eligibleMains = mainOptions.filter(
-        meal =>
+        (meal) =>
           meal.canSA ||
           (meal.canHaveSide &&
             sideOptions.length > 0 &&
-            helperOptions.some(helper => helper.id !== meal.id))
+            helperOptions.some((helper) => helper.id !== meal.id)),
       );
       dayMenu = threeCourse(eligibleMains, helperOptions, sideOptions);
     } else {
@@ -167,6 +227,10 @@ function managingAgent(mealList = meals, days = dayElements) {
 function renderWeeklyPlan(weeklyPlan) {
   for (const container of weeklyMealContainers) {
     container.replaceChildren();
+    const accordion = container
+      .closest(".weekly-day")
+      ?.querySelector("details");
+    if (accordion) accordion.open = false;
   }
 
   for (const [dayId, dayMenu] of Object.entries(weeklyPlan)) {
@@ -182,18 +246,19 @@ function renderWeeklyPlan(weeklyPlan) {
 
     for (const meal of dayMenu) {
       const mealElement = weeklyMealTemplate.content.cloneNode(true);
+      setMealImage(mealElement, meal);
       const mealArticle = mealElement.querySelector(".weekly-meal");
       const ingredientsDetails = mealElement.querySelector(
-        ".weekly-meal-ingredients-details"
+        ".weekly-meal-ingredients-details",
       );
       const ingredientsList = mealElement.querySelector(
-        ".weekly-meal-ingredients"
+        ".weekly-meal-ingredients",
       );
       const instructionsDetails = mealElement.querySelector(
-        ".weekly-meal-instructions-details"
+        ".weekly-meal-instructions-details",
       );
       const instructionsText = mealElement.querySelector(
-        ".weekly-meal-instructions"
+        ".weekly-meal-instructions",
       );
 
       mealArticle.querySelector(".weekly-meal-title").textContent = meal.name;
@@ -205,7 +270,7 @@ function renderWeeklyPlan(weeklyPlan) {
       } else {
         for (const ingredient of ingredients) {
           const listItem = document.createElement("li");
-          listItem.textContent = ingredient;
+          listItem.textContent = `${ingredient.quantity} g ${ingredient.name}`;
           ingredientsList.append(listItem);
         }
       }
@@ -221,81 +286,152 @@ function renderWeeklyPlan(weeklyPlan) {
   }
 }
 
+manuelSelection.addEventListener("click", () => {
+  const isHidden = manuelSelectionOptions.classList.toggle("hidden");
 
-manuelSelection.addEventListener("click", ()=> {
-manuelSelectionOptions.classList.toggle("hidden");
-})
+  if (!isHidden) {
+    manuelSelectionOptions.scrollIntoView({
+      behavior: "smooth",
+      block: "nearest",
+    });
+  }
+});
 
-generateButton.addEventListener("click", () => {
+manuelChoice.addEventListener("click", () => {
   const weeklyPlan = managingAgent();
 
   if (weeklyPlan === null) {
     window.alert(
-      "Seçimlere uygun haftalık plan oluşturulamadı. Her gün için seçim yaptığını ve yeterli yemek adayı olduğunu kontrol et."
+      "Seçimlere uygun haftalık plan oluşturulamadı. Her gün için seçim yaptığını ve yeterli yemek adayı olduğunu kontrol et.",
     );
     return;
   }
 
   renderWeeklyPlan(weeklyPlan);
-  weeklyDayCards.forEach(dayCard => dayCard.classList.remove("hidden"));
+  weeklyDayCards.forEach((dayCard) => dayCard.classList.remove("hidden"));
   weeklyDessertSection.classList.add("hidden");
-  weeklyDessertButton.classList.remove("hidden");
-  showSection(weeklyListSection);
-  weeklyListSection.scrollIntoView({ behavior: "smooth" });
+  weeklyListTitle.classList.remove("hidden");
+  weeklyDessertButton.classList.add("hidden");
+  weeklyResetButton.classList.remove("hidden");
+  showMainWithResults(weeklyListSection, "has-weekly-results");
+  const selectedMeals = Object.values(weeklyPlan).flat();
+renderIngredients(sumIngredients(selectedMeals));
+  
 });
 
 weeklyResetButton.addEventListener("click", () => {
-  courseOptions.forEach(option => {
+  courseOptions.forEach((option) => {
     option.checked = false;
   });
 
-  weeklyDayCards.forEach(dayCard => dayCard.classList.add("hidden"));
+  weeklyDayCards.forEach((dayCard) => dayCard.classList.add("hidden"));
   weeklyDessertSection.classList.add("hidden");
+  weeklyListTitle.classList.add("hidden");
   weeklyDessertButton.classList.add("hidden");
+  weeklyResetButton.classList.add("hidden");
   showSection(mainPageSection);
   mainPageSection.scrollIntoView({ behavior: "smooth" });
+  
 });
 
-navigationBar.addEventListener("click", event => {
-  const link = event.target.closest?.("a[href^='#']");
-  if (!link) return;
+// DAILY CHOICE AGENTS
 
-  const targetSection = document.getElementById(link.getAttribute("href").slice(1));
-  if (pageSections.includes(targetSection)) {
-    showSection(targetSection);
+const selectionCards = document.querySelectorAll(".selection");
+
+selectionCards.forEach((card) => {
+  card.addEventListener("click", (event) => {
+    if (event.target.closest("button")) return;
+    card.querySelector(".selection-button").click();
+  });
+});
+
+const dailyResultContainer = document.getElementById("daily-result");
+const dailyChoice = document.getElementById("daily-choice");
+const resetDailyChoice = document.getElementById("reset-daily-choice");
+
+function renderDaily() {
+  const mainOptions = meals.filter((meal) => meal.role.includes("main"));
+  const helperOptions = meals.filter((meal) => meal.role.includes("helper"));
+  const sideOptions = meals.filter((meal) => meal.role.includes("side"));
+  const selectedMeals = threeCourse(mainOptions, helperOptions, sideOptions);
+
+  dailyResultContainer.replaceChildren();
+  if (selectedMeals === null) return;
+
+  for (const meal of selectedMeals) {
+    const mealElement = weeklyMealTemplate.content.cloneNode(true);
+    setMealImage(mealElement, meal);
+    const mealArticle = mealElement.querySelector(".weekly-meal");
+    const ingredientsDetails = mealElement.querySelector(
+      ".weekly-meal-ingredients-details",
+    );
+    const ingredientsList = mealElement.querySelector(
+      ".weekly-meal-ingredients",
+    );
+    const instructionsDetails = mealElement.querySelector(
+      ".weekly-meal-instructions-details",
+    );
+    const instructionsText = mealElement.querySelector(
+      ".weekly-meal-instructions",
+    );
+
+    mealArticle.querySelector(".weekly-meal-title").textContent = meal.name;
+
+    const ingredients = Array.isArray(meal.ingredient) ? meal.ingredient : [];
+    if (ingredients.length === 0) {
+      ingredientsDetails.remove();
+    } else {
+      for (const ingredient of ingredients) {
+        const listItem = document.createElement("li");
+        listItem.textContent = `${ingredient.quantity} g ${ingredient.name}`;
+        ingredientsList.append(listItem);
+      }
+    }
+
+    if (meal.instructions) {
+      instructionsText.textContent = meal.instructions;
+    } else {
+      instructionsDetails.remove();
+    }
+
+    dailyResultContainer.append(mealElement);
   }
+
+  const ingredientTotals = sumIngredients(selectedMeals);
+renderIngredients(ingredientTotals);
+}
+
+dailyChoice.addEventListener("click", () => {
+  renderDaily();
+  manuelSelectionOptions.classList.add("hidden");
+  showMainWithResults(dailyResultSection, "has-daily-results");
 });
 
-window.addEventListener("hashchange", () => {
-  const targetSection = window.location.hash
-    ? document.getElementById(window.location.hash.slice(1))
-    : mainPageSection;
-
-  if (pageSections.includes(targetSection)) {
-    showSection(targetSection);
-  }
+resetDailyChoice.addEventListener("click", () => {
+  dailyResultContainer.replaceChildren();
+  showSection(mainPageSection);
 });
 
+// DESSERT CHOICE AGENTS
 
-// TATLI SEÇİMİ
+const dessertButton = document.getElementById("dessert");
+const weeklyDessertButton = document.getElementById("weekly-dessert");
+const dessertContainer = document.getElementById("weekly-des");
 
 function renderDessert() {
   if (dessert.length === 0) return;
 
   const selectedDes = dessert[generateRandom(dessert)];
   const dessertElement = weeklyMealTemplate.content.cloneNode(true);
-
+  setMealImage(dessertElement, selectedDes);
   dessertElement.querySelector(".weekly-meal-title").textContent =
     selectedDes.name;
 
   const ingredientsList = dessertElement.querySelector(
-    ".weekly-meal-ingredients"
+    ".weekly-meal-ingredients",
   );
-
   if (selectedDes.ingredient.length === 0) {
-    dessertElement
-      .querySelector(".weekly-meal-ingredients-details")
-      .remove();
+    dessertElement.querySelector(".weekly-meal-ingredients-details").remove();
   } else {
     for (const ingredient of selectedDes.ingredient) {
       const item = document.createElement("li");
@@ -305,9 +441,8 @@ function renderDessert() {
   }
 
   const instructionsDetails = dessertElement.querySelector(
-    ".weekly-meal-instructions-details"
+    ".weekly-meal-instructions-details",
   );
-
   if (selectedDes.instructions) {
     dessertElement.querySelector(".weekly-meal-instructions").textContent =
       selectedDes.instructions;
@@ -317,14 +452,59 @@ function renderDessert() {
 
   dessertContainer.replaceChildren(dessertElement);
   weeklyDessertSection.classList.remove("hidden");
+  renderIngredients(sumIngredients([selectedDes]));
 }
 
 dessertButton.addEventListener("click", () => {
-  weeklyDayCards.forEach(dayCard => dayCard.classList.add("hidden"));
+  weeklyDayCards.forEach((dayCard) => dayCard.classList.add("hidden"));
   renderDessert();
-  weeklyDessertButton.classList.remove("hidden");
-  showSection(weeklyListSection);
-  weeklyListSection.scrollIntoView({ behavior: "smooth" });
+  weeklyListTitle.classList.remove("hidden");
+  weeklyDessertButton.classList.add("hidden");
+  weeklyResetButton.classList.remove("hidden");
+  manuelSelectionOptions.classList.add("hidden");
+  showMainWithResults(weeklyListSection, "has-dessert-results");
 });
 
 weeklyDessertButton.addEventListener("click", renderDessert);
+
+
+// INGREDIENT LIST PAGE
+
+const ingList = document.getElementById("ing-list");
+
+function sumIngredients(selectedMeals) {
+  const ingredientTotals = {};
+
+  for (const meal of selectedMeals) {
+    for (const ingredient of meal.ingredient) {
+      ingredientTotals[ingredient.name] =
+        (ingredientTotals[ingredient.name] ?? 0) + ingredient.quantity;
+    }
+  }
+
+  return ingredientTotals;
+}
+
+function renderIngredients(ingredientTotals) {
+  ingList.replaceChildren();
+
+  for (const [name, quantity] of Object.entries(ingredientTotals)) {
+    const listItem = document.createElement("li");
+    const ingredientButton = document.createElement("button");
+    ingredientButton.setAttribute("type", "button");
+    ingredientButton.className = "ingredient-option";
+    ingredientButton.dataset.name = name;
+    ingredientButton.dataset.quantity = quantity;
+    ingredientButton.textContent = `${quantity} g ${name}`;
+    listItem.append(ingredientButton);
+    ingList.append(listItem);
+  }
+}
+
+
+
+// SHOPPING LIST PAGE
+
+const shopList = document.getElementById("shop-list");
+
+// SETTINGS PAGE

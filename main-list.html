@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yemek Listesi</title>
+  <style>
+    :root {
+      color: #20150f;
+      background: #ffecd0;
+      font-family: Georgia, "Times New Roman", serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 24px 16px 40px;
+    }
+
+    h1 {
+      margin: 0 0 24px;
+      text-align: center;
+    }
+
+    .categories {
+      display: grid;
+      gap: 18px;
+    }
+
+    .category {
+      min-width: 0;
+      padding: 18px;
+      border: 2px solid orangered;
+      border-radius: 14px;
+      background: #fff5e7;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      color: #b83200;
+      font-size: 1.25rem;
+    }
+
+    .meal-list {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px 18px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .meal-list li {
+      min-width: 0;
+      line-height: 1.4;
+    }
+
+    .meal-number {
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    @media (max-width: 700px) {
+      .meal-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 460px) {
+      body {
+        padding: 18px 12px 28px;
+      }
+
+      .category {
+        padding: 14px;
+      }
+
+      .meal-list {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Yemek Listesi</h1>
+    <div class="categories">
+    <section class="category">
+      <h2>Et, Tavuk ve Kebaplar</h2>
+      <ol class="meal-list">
+        <li><span class="meal-number">1.</span> Hamburger m</li>
+        <li><span class="meal-number">2.</span> Izgara Et m</li>
+        <li><span class="meal-number">3.</span> Hindi Haşlama m</li>
+        <li><span class="meal-number">4.</span> Kuru Köfte m</li>
+        <li><span class="meal-number">5.</span> İzmir Köfte m</li>
+        <li><span class="meal-number">6.</span> KFC Usulü Kızarmış Tavuk m</li>
+        <li><span class="meal-number">7.</span> Tavuk Sote m</li>
+        <li><span class="meal-number">8.</span> Et Sote m</li>
+        <li><span class="meal-number">9.</span> Etli Nohut Yemeği m</li>
+        <li><span class="meal-number">10.</span> Antrikot m</li>
+        <li><span class="meal-number">11.</span> Sarımsaklı Tereyağlı Steak m</li>
+        <li><span class="meal-number">12.</span> Şinitzel m</li>
+        <li><span class="meal-number">13.</span> Cordon Bleu m</li>
+        <li><span class="meal-number">14.</span> Chicken Tenders m</li>
+        <li><span class="meal-number">15.</span> Adana Kebap m</li>
+        <li><span class="meal-number">16.</span> Beyti m</li>
+        <li><span class="meal-number">17.</span> Sulu Köfte m</li>
+        <li><span class="meal-number">18.</span> İskender m</li>
+        <li><span class="meal-number">19.</span> Et/Tavuk Döner m </li>
+        <li><span class="meal-number">20.</span> Teriyaki Soslu Tavuk Fried Rice m</li>
+        <li><span class="meal-number">21.</span> Satay Soslu Tavuk Fried Rice m</li>
+        <li><span class="meal-number">22.</span> Karnıyarık m</li>
+        <li><span class="meal-number">23.</span> Patlıcan Musakka m</li>
+        <li><span class="meal-number">24.</span> Etli Patates Yemeği m</li>
+        <li><span class="meal-number">25.</span> Özbek Pilavı m</li>
+        <li><span class="meal-number">26.</span> Çökertme Kebabı m</li>
+        <li><span class="meal-number">27.</span> Tepsi Kebabı m</li>
+        <li><span class="meal-number">28.</span> Fırında Tavuk But m</li>
+        <li><span class="meal-number">29.</span> Lahmacun sa</li>
+        <li><span class="meal-number">30.</span> Tavuk Şiş m</li>
+      </ol>
+    </section>
+    <section class="category">
+      <h2>Balık ve Deniz Ürünleri</h2>
+      <ol class="meal-list">
+        <li><span class="meal-number">31.</span> Izgara Balık m</li>
+        <li><span class="meal-number">32.</span> Fırında Somon m</li>
+        <li><span class="meal-number">33.</span> Pane Balık m</li>
+        <li><span class="meal-number">34.</span> Kalamar Tava m</li>
+      </ol>
+    </section>
+    <section class="category">
+      <h2>Çorbalar</h2>
+      <ol class="meal-list">
+        <li><span class="meal-number">35.</span> Mercimek Çorbası s</li>
+        <li><span class="meal-number">36.</span> Domates Çorbası s</li>
+        <li><span class="meal-number">37.</span> Brokoli Çorbası s</li>
+        <li><span class="meal-number">38.</span> Mantar Çorbası s</li>
+        <li><span class="meal-number">39.</span> Balkabağı Çorbası s</li>
+        <li><span class="meal-number">40.</span> Tarhana Çorbası s</li>
+        <li><span class="meal-number">41.</span> Şehriye Çorbası s</li>
+        <li><span class="meal-number">42.</span> Terbiyeli Tavuk Çorbası s</li>
+        <li><span class="meal-number">43.</span> Ezogelin Çorbası s</li>
+        <li><span class="meal-number">44.</span> Yoğurt Çorbası s</li>
+      </ol>
+    </section>
+    <section class="category">
+      <h2>Pilav, Makarna ve Fırın Yemekleri</h2>
+      <ol class="meal-list">
+        <li><span class="meal-number">45.</span> Karışık Pizza sa</li>
+        <li><span class="meal-number">46.</span> Pirinç Pilavı h</li>
+        <li><span class="meal-number">47.</span> Bulgur Pilavı h</li>
+        <li><span class="meal-number">48.</span> Salçalı Domatesli Makarna h</li>
+        <li><span class="meal-number">49.</span> Kaşarlı Mantarlı Makarna h</li>
+        <li><span class="meal-number">50.</span> Kaşarlı Sucuklu Tost h</li>
+        <li><span class="meal-number">51.</span> Pizza sa</li>
+        <li><span class="meal-number">52.</span> Kıymalı Lazanya sa</li>
+        <li><span class="meal-number">53.</span> Kıymalı/Peynirli Pide sa</li>
+        <li><span class="meal-number">54.</span> Mantı sa</li>
+        <li><span class="meal-number">55.</span> Pinsa h</h1>
+        </h1></s></li>
+        <li><span class="meal-number">56.</span> Flammkuchen sa</li>
+        <li><span class="meal-number">57.</span> Börek sa</li>
+        <li><span class="meal-number">58.</span> Sigara Böreği h</li>
+        <li><span class="meal-number">59.</span> Fırında Makarna sa</li>
+        <li><span class="meal-number">60.</span> Garnitürlü Pirinç Pilavı h</li>
+      </ol>
+    </section>
+    <section class="category">
+      <h2>Sebze ve Bakliyat Yemekleri</h2>
+      <ol class="meal-list">
+        <li><span class="meal-number">61.</span> Kuru Fasulye h</li>
+        <li><span class="meal-number">62.</span> Buharda Sebze h</li>
+        <li><span class="meal-number">63.</span> Kabak Yemeği h</li>
+        <li><span class="meal-number">64.</span> Taze Fasulye h</li>
+        <li><span class="meal-number">65.</span> Ispanak Yemeği h</li>
+        <li><span class="meal-number">66.</span> Kereviz Yemeği h</li>
+        <li><span class="meal-number">67.</span> Menemen sa</li>
+        <li><span class="meal-number">68.</span> Patates Yemeği h</li>
+        <li><span class="meal-number">69.</span> Karnabahar/Kabak/Patates Graten h</li>
+        <li><span class="meal-number">70.</span> İmam Bayıldı h</li>
+        <li><span class="meal-number">71.</span> Zeytinyağlı Pırasa h</li>
+        <li><span class="meal-number">72.</span> Enginar Yemeği h</li>
+        <li><span class="meal-number">73.</span> Karnabahar Kızartma h</li>
+        <li><span class="meal-number">74.</span> Karışık Kızartma h</li>
+        <li><span class="meal-number">75.</span> Patates Püresi s</li>
+        <li><span class="meal-number">76.</span> Biber Dolması h</li>
+        <li><span class="meal-number">77.</span> Yaprak Sarma h</li>
+        <li><span class="meal-number">78.</span> Şakşuka s</li>
+      </ol>
+    </section>
+    <section class="category">
+      <h2>Salatalar, Mezeler ve Soğuklar</h2>
+      <ol class="meal-list">
+        <li><span class="meal-number">79.</span> Havuç Tarator s</li>
+        <li><span class="meal-number">80.</span> Yoğurtlu Havuçlu Kabak Mezesi s</li>
+        <li><span class="meal-number">81.</span> Etsiz Çiğ Köfte s</li>
+        <li><span class="meal-number">82.</span> Mercimek Köftesi h</li>
+        <li><span class="meal-number">83.</span> Mücver h</li>
+        <li><span class="meal-number">84.</span> Kısır h</li>
+        <li><span class="meal-number">85.</span> Yeşillik Salatası s</li>
+        <li><span class="meal-number">86.</span> Yeşil Mercimekli Kuskus Salatası s</li>
+        <li><span class="meal-number">87.</span> Çoban Salatası s</li>
+        <li><span class="meal-number">88.</span> Gavurdağ Salatası s</li>
+        <li><span class="meal-number">89.</span> Çerkes Tavuğu h</li>
+        <li><span class="meal-number">90.</span> Girit Ezmesi s</li>
+        <li><span class="meal-number">91.</span> Patlıcan Ezme s</li>
+        <li><span class="meal-number">92.</span> Rus Salatası s</li>
+        <li><span class="meal-number">93.</span> Antalya Piyazı s</li>
+        <li><span class="meal-number">94.</span> Cacık s</li>
+      </ol>
+    </section>
+    <section class="category">
+      <h2>Atıştırmalıklar ve Yan Lezzetler</h2>
+      <ol class="meal-list">
+        <li><span class="meal-number">95.</span> Patates Kızartması s</li>
+        <li><span class="meal-number">96.</span> Mozzarella Sticks s</li>
+        <li><span class="meal-number">97.</span> Soğan Halkası s</li>
+        <li><span class="meal-number">98.</span> Blooming Onion h</li>
+      </ol>
+    </section>
+    </div>
+  </main>
+</body>
+</html>
