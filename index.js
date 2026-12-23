@@ -8,7 +8,7 @@ const mainPageSection = document.getElementById("main-page");
 const weeklyListSection = document.getElementById("weekly-list");
 const weeklyListTitle = document.getElementById("weekly-list-title");
 const ingredientsSection = document.getElementById("ing-list-container");
-const shoppingSection = document.getElementById("shop-list");
+const shoppingSection = document.getElementById("shop-list-container");
 const settingsSection = document.getElementById("settings");
 const dailyResultSection = document.getElementById("daily-result-section");
 const resultSections = [dailyResultSection, weeklyListSection];
@@ -20,7 +20,18 @@ const pageSections = [
   settingsSection,
 ];
 
+function setActiveNavigation(section) {
+  for (const link of navigationBar.querySelectorAll("a[href^='#']")) {
+    if (link.getAttribute("href") === `#${section.id}`) {
+      link.setAttribute("aria-current", "page");
+    } else {
+      link.removeAttribute("aria-current");
+    }
+  }
+}
+
 function showSection(sectionToShow) {
+  setActiveNavigation(sectionToShow);
   document.body.classList.remove(
     "has-weekly-results",
     "has-daily-results",
@@ -33,6 +44,7 @@ function showSection(sectionToShow) {
 }
 
 function showMainWithResults(resultSection, layoutClass) {
+  setActiveNavigation(mainPageSection);
   for (const section of pageSections) {
     section.classList.toggle("hidden", section !== mainPageSection);
   }
@@ -315,8 +327,7 @@ manuelChoice.addEventListener("click", () => {
   weeklyResetButton.classList.remove("hidden");
   showMainWithResults(weeklyListSection, "has-weekly-results");
   const selectedMeals = Object.values(weeklyPlan).flat();
-renderIngredients(sumIngredients(selectedMeals));
-  
+  renderIngredients(sumIngredients(selectedMeals));
 });
 
 weeklyResetButton.addEventListener("click", () => {
@@ -331,7 +342,6 @@ weeklyResetButton.addEventListener("click", () => {
   weeklyResetButton.classList.add("hidden");
   showSection(mainPageSection);
   mainPageSection.scrollIntoView({ behavior: "smooth" });
-  
 });
 
 // DAILY CHOICE AGENTS
@@ -398,7 +408,7 @@ function renderDaily() {
   }
 
   const ingredientTotals = sumIngredients(selectedMeals);
-renderIngredients(ingredientTotals);
+  renderIngredients(ingredientTotals);
 }
 
 dailyChoice.addEventListener("click", () => {
@@ -435,7 +445,7 @@ function renderDessert() {
   } else {
     for (const ingredient of selectedDes.ingredient) {
       const item = document.createElement("li");
-      item.textContent = ingredient;
+      item.textContent = `${ingredient.quantity} g ${ingredient.name}`;
       ingredientsList.append(item);
     }
   }
@@ -467,7 +477,6 @@ dessertButton.addEventListener("click", () => {
 
 weeklyDessertButton.addEventListener("click", renderDessert);
 
-
 // INGREDIENT LIST PAGE
 
 const ingList = document.getElementById("ing-list");
@@ -495,16 +504,55 @@ function renderIngredients(ingredientTotals) {
     ingredientButton.className = "ingredient-option";
     ingredientButton.dataset.name = name;
     ingredientButton.dataset.quantity = quantity;
+    const isSelected = shoppingItems.some(([itemName]) => itemName === name);
+    ingredientButton.classList.toggle("is-selected", isSelected);
+    ingredientButton.setAttribute("aria-pressed", String(isSelected));
     ingredientButton.textContent = `${quantity} g ${name}`;
     listItem.append(ingredientButton);
     ingList.append(listItem);
   }
 }
 
-
-
 // SHOPPING LIST PAGE
 
 const shopList = document.getElementById("shop-list");
+
+const shoppingItems = [];
+
+function renderShoppingList() {
+  shopList.replaceChildren();
+  for (const [name, quantity] of shoppingItems) {
+    const listItem = document.createElement("li");
+    const ingredientButton = document.createElement("button");
+    ingredientButton.setAttribute("type", "button");
+    ingredientButton.className = "ingredient-option";
+    ingredientButton.dataset.name = name;
+    ingredientButton.dataset.quantity = quantity;
+    ingredientButton.textContent = `${quantity} g ${name}`;
+    listItem.append(ingredientButton);
+    shopList.append(listItem);
+  }
+}
+
+ingList.addEventListener("click", (event) => {
+  const button = event.target.closest(".ingredient-option");
+  if (!button) return;
+
+  const name = button.dataset.name;
+  const quantity = button.dataset.quantity;
+  const existingIndex = shoppingItems.findIndex(
+    ([itemName]) => itemName === name
+  );
+
+  if (existingIndex === -1) {
+    shoppingItems.push([name, quantity]);
+  } else {
+    shoppingItems.splice(existingIndex, 1);
+  }
+  const isSelected = existingIndex === -1;
+  button.classList.toggle("is-selected", isSelected);
+  button.setAttribute("aria-pressed", String(isSelected));
+  renderShoppingList();
+});
 
 // SETTINGS PAGE
