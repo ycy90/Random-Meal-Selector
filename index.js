@@ -541,7 +541,7 @@ ingList.addEventListener("click", (event) => {
   const name = button.dataset.name;
   const quantity = button.dataset.quantity;
   const existingIndex = shoppingItems.findIndex(
-    ([itemName]) => itemName === name
+    ([itemName]) => itemName === name,
   );
 
   if (existingIndex === -1) {
@@ -556,3 +556,85 @@ ingList.addEventListener("click", (event) => {
 });
 
 // SETTINGS PAGE
+
+// MEAL SUGGESTION
+
+const addIngredient = document.getElementById("add-ingredient");
+const mealSuggestionForm = document.getElementById("recipe-suggestion-form");
+const ingredientRows = document.getElementById("ingredient-rows");
+const firstIngredientRow = ingredientRows.querySelector(".ingredient-row");
+const recipeJson = document.getElementById("recipe-json");
+
+addIngredient.addEventListener("click", () => {
+  const extraRow = firstIngredientRow.cloneNode(true);
+  for (const input of extraRow.querySelectorAll("input")) {
+    input.value = "";
+  }
+  const removeButton = document.createElement("button");
+removeButton.type = "button";
+removeButton.textContent = "Satırı kaldır";
+
+removeButton.addEventListener("click", () => {
+  extraRow.remove();
+});
+
+extraRow.append(removeButton);
+ingredientRows.append(extraRow);
+});
+
+
+
+mealSuggestionForm.addEventListener("submit", () => {
+  const ingredients = [];
+
+  for (const row of ingredientRows.querySelectorAll(".ingredient-row")) {
+    const ingredientName = row
+      .querySelector(".ingredient-name")
+      .value.trim();
+    const quantity = Number(
+      row.querySelector(".ingredient-quantity").value,
+    );
+
+    ingredients.push({
+      name:
+        ingredientName[0].toLocaleUpperCase("tr-TR") +
+        ingredientName.slice(1),
+      quantity,
+    });
+  }
+
+  const recipe = {
+    name: document.getElementById("name-recipe").value.trim(),
+    ingredient: ingredients,
+    instructions: document
+      .getElementById("instruction-recipe")
+      .value.trim(),
+    role: [
+      mealSuggestionForm.querySelector(
+        'input[name="recipe-role"]:checked',
+      ).value,
+    ],
+    category: [
+      mealSuggestionForm.querySelector(
+        'input[name="recipe-category"]:checked',
+      ).value,
+    ],
+    canHaveSide:
+      mealSuggestionForm.querySelector(
+        'input[name="recipe-can-have-side"]:checked',
+      ).value === "true",
+    canSA:
+      mealSuggestionForm.querySelector(
+        'input[name="recipe-can-stand-alone"]:checked',
+      ).value === "true",
+    image: "",
+  };
+
+  recipeJson.value = JSON.stringify(recipe);
+
+  for (const radio of mealSuggestionForm.querySelectorAll(
+    'input[type="radio"]',
+  )) {
+    radio.disabled = true;
+  }
+});

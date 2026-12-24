@@ -18,7 +18,6 @@ export const meals = [
     instructions: "Kıymayı tuz ve karabiberle yoğurup iki eşit parçaya bölün; yaklaşık 1,5 cm kalınlığında köfteler hazırlayın. Tavayı veya ızgarayı iyice ısıtıp hafifçe yağlayın. Köfteleri her iki yüzü kızarıp içi pişene kadar yaklaşık 4-5 dakika pişirin. Son dakikada üzerlerine cheddar koyup eritin. Ekmekleri kesik yüzleri tavada hafifçe kızarana kadar ısıtın. Ekmeklerin arasına köfte, domates, soğan, marul ve turşuyu yerleştirip ketçapla servis edin.",
     role: ["main"],
     category: ["protein"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -42,7 +41,6 @@ export const meals = [
     instructions: "Un, maya, tuz ve şekeri karıştırın. Ilık suyu ve zeytinyağını ekleyip pürüzsüz bir hamur olana kadar yoğurun; üzerini kapatıp yaklaşık 45 dakika mayalandırın. Fırını 220°C'ye ısıtın. Hamuru yaklaşık 30 cm çapında açıp domates sosunu yayın. Mozzarella, hindi jambon, ince dilimlenmiş mantar ve zeytini üzerine dağıtıp kekik serpin. Kenarları kızarıp peynir eriyene kadar yaklaşık 12-15 dakika pişirin.",
     role: ["main"],
     category: ["carbohydrate"],
-    canCombine: false,
     canHaveSide: false,
     canSA: true,
     image: ""
@@ -59,7 +57,6 @@ export const meals = [
     instructions: "Etleri pişirmeden önce oda sıcaklığında yaklaşık 20 dakika bekletin ve kâğıt havluyla kurulayın. Her iki yüzüne zeytinyağı sürüp tuz ve karabiber serpin. Izgarayı yüksek ateşte iyice ısıtın. Etleri kalınlıklarına ve tercih edilen pişme derecesine göre her yüzünü yaklaşık 2-4 dakika ızgarada pişirin. Servisten önce 5 dakika dinlendirin.",
     role: ["main"],
     category: ["protein"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -77,7 +74,6 @@ export const meals = [
     instructions: "Pirinci birkaç kez yıkayıp süzün. Tencerede tereyağı ve zeytinyağını ısıtın; arpa şehriyeyi altın rengi olana kadar kavurun. Pirinci ekleyip 3-4 dakika kavurun. Sıcak suyu ve tuzu ekleyip kapağı kapatın. Kısık ateşte suyunu çekene kadar yaklaşık 15-18 dakika pişirin. Ocaktan alıp kapağı kapalı şekilde 10 dakika demlendirin.",
     role: ["helper"],
     category: ["carbohydrate"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -99,7 +95,6 @@ export const meals = [
     instructions: "Soğanı küçük küpler halinde doğrayın. Tencerede tereyağı ve zeytinyağını ısıtıp soğanı yumuşayana kadar kavurun. Domates ve biber salçasını ekleyip kokusu çıkana kadar karıştırın. Bulguru ekleyip 1-2 dakika kavurun. Sıcak suyu, tuzu, karabiberi ve naneyi ekleyin. Kapağı kapalı olarak kısık ateşte suyunu çekene kadar yaklaşık 15-20 dakika pişirin. Ocaktan alıp 10 dakika demlendirin.",
     role: ["helper"],
     category: ["carbohydrate"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -120,7 +115,6 @@ export const meals = [
     instructions: "Makarnayı tuzlu kaynar suda paket üzerindeki süreye göre haşlayıp süzün. Domatesleri rendeleyin. Tavada zeytinyağını ısıtıp domates salçasını 1 dakika kavurun. Rendelenmiş domatesi ve ezilmiş sarımsağı ekleyip sos koyulaşana kadar pişirin. Tuz, kekik ve karabiberi ekleyin. Haşlanmış makarnayı sosa alıp iyice karıştırın ve sıcak servis edin.",
     role: ["helper"],
     category: ["carbohydrate"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -142,7 +136,6 @@ export const meals = [
     instructions: "Makarnayı tuzlu kaynar suda paket üzerindeki süreye göre haşlayıp süzün. Mantarları dilimleyin, soğanı küçük doğrayın ve sarımsağı ezin. Tavada tereyağı ile zeytinyağını ısıtıp soğanı yumuşatın. Mantarları ekleyip suyunu salıp çekene kadar yüksek ateşte pişirin; sarımsak ve karabiberi ekleyin. Makarnayı tavaya alıp karıştırın. Rendelenmiş kaşarı ekleyip eriyene kadar karıştırın ve sıcak servis edin.",
     role: ["helper"],
     category: ["carbohydrate"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -164,7 +157,6 @@ export const meals = [
     instructions: "Hindi etini iri kuşbaşı doğrayın. Tencerede zeytinyağını ısıtıp eti renk alana kadar mühürleyin. Doğranmış soğanı ve sarımsağı ekleyip kısa süre kavurun. Suyu ekleyin; kaynayınca ateşi kısıp hindi yumuşayana kadar yaklaşık 25 dakika pişirin. Küp doğranmış patates ve havucu ekleyip sebzeler yumuşayana kadar 15-20 dakika daha pişirin. Limon suyu, tuz ve karabiberi ekleyip sıcak servis edin.",
     role: ["main"],
     category: ["protein"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -186,7 +178,6 @@ export const meals = [
     instructions: "Bayat ekmek içini az suyla ıslatıp iyice sıkın. Soğanı rendeleyin; kıyma, ekmek içi, soğan, yumurta, ince kıyılmış maydanoz, tuz ve baharatlarla birlikte 5 dakika yoğurun. Harcı buzdolabında 30 dakika dinlendirin. Elinizi hafifçe ıslatarak köftelere yassı oval şekil verin. Tavada ayçiçeği yağını ısıtıp köftelerin iki yüzünü orta ateşte tamamen pişene ve kızarana kadar tavada kızartın.",
     role: ["main"],
     category: ["protein"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -212,7 +203,6 @@ export const meals = [
     instructions: "Kıymayı rendelenmiş soğan, yumurta, galeta unu, ince kıyılmış maydanoz, tuz ve baharatlarla yoğurup oval köfteler hazırlayın. Patatesleri elma dilimi doğrayın. Köfteleri ve patatesleri sıvı yağın bir kısmıyla tavada hafifçe kızartın. Fırın kabına köfte ve patatesleri dizip aralarına doğranmış domates ve sivri biberleri yerleştirin. Domates salçasını sıcak suda açıp üzerine dökün. Önceden ısıtılmış 190°C fırında patatesler yumuşayıp sos koyulaşana kadar yaklaşık 30-35 dakika pişirin.",
     role: ["main"],
     category: ["protein"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -237,7 +227,6 @@ export const meals = [
     instructions: "Tavuk parçalarını kefir ve tuzun yarısıyla karıştırıp buzdolabında en az 4 saat marine edin. Unu mısır nişastası ve kalan baharatlarla karıştırın. Tavuk parçalarını kefirden çıkarıp fazla marinadı akıtın; unlu karışıma bastırarak kaplayın. Daha kalın bir kaplama için parçaları tekrar kefire ve una bulayın. Derin bir tencerede kızartma yağını 170°C'ye ısıtın. Tavukları partiler halinde, dışı altın rengi ve içi tamamen pişene kadar yaklaşık 12-15 dakika kızartın; en kalın parçanın iç sıcaklığının 74°C'ye ulaştığını kontrol edin. Tel ızgara üzerinde süzdürün.",
     role: ["main"],
     category: ["protein"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -260,7 +249,6 @@ export const meals = [
     instructions: "Tavuk göğsünü kuşbaşı doğrayın. Geniş tavada sıvı yağı ısıtıp tavukları yüksek ateşte renk alana kadar soteleyin. Doğranmış soğanı ve biberleri ekleyip birkaç dakika pişirin. Domates salçasını ekleyerek kısa süre kavurun; küp doğranmış domatesi ve baharatları ilave edin. Domates yumuşayıp tavuk tamamen pişene kadar yaklaşık 10-12 dakika soteleyin.",
     role: ["main"],
     category: ["protein"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -284,7 +272,6 @@ export const meals = [
     instructions: "Dana etini küçük kuşbaşı doğrayın. Tencerede sıvı yağı ısıtıp eti yüksek ateşte suyunu salıp tekrar çekene kadar kavurun. Tereyağı ve ince doğranmış soğanı ekleyip soğan yumuşayana kadar pişirin. Biberleri ve sarımsağı ekleyip birkaç dakika soteleyin. Domates salçasını ve doğranmış domatesleri ilave edin. Sıcak suyu ekleyip kapağı kapalı şekilde et yumuşayana kadar kısık ateşte yaklaşık 35-45 dakika pişirin. Tuz ve baharatları sonlara doğru ekleyip sıcak servis edin.",
     role: ["main"],
     category: ["protein"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -300,7 +287,6 @@ export const meals = [
     instructions: "Patatesleri soyup eşit kalınlıkta çubuklar halinde kesin ve soğuk suda durulayın. Kızartmadan önce iyice kurulayın. Ayçiçeği yağını derin bir tencerede 170-175°C'ye ısıtın. Patatesleri yağı soğutmayacak küçük partiler halinde, altın rengi ve çıtır olana kadar kızartın. Yağını süzdürüp sıcakken tuzlayın.",
     role: ["side"],
     category: ["carbohydrate"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -319,7 +305,6 @@ export const meals = [
     instructions: "Havuçları rendeleyin. Tavada zeytinyağını ısıtıp havuçları yumuşayana kadar 5-6 dakika soteleyin ve soğumaya bırakın. Süzme yoğurdu ezilmiş sarımsak ve tuzla karıştırın. Soğuyan havuçları yoğurda ekleyip karıştırın. Üzerine iri kıyılmış ceviz serperek servis edin.",
     role: ["side"],
     category: ["fiber"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -339,7 +324,6 @@ export const meals = [
     instructions: "Kabak ve havucu rendeleyin. Tavada zeytinyağını ısıtıp sebzeleri suyunu çekip yumuşayana kadar yaklaşık 10 dakika soteleyin. Karışımı tamamen soğumaya bırakın. Yoğurdu tuzla karıştırıp soğuyan sebzelerle birleştirin. İnce kıyılmış dereotu ve iri dövülmüş ceviz ekleyin. Servisten önce buzdolabında 20 dakika dinlendirin.",
     role: ["side"],
     category: ["fiber"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -364,7 +348,6 @@ export const meals = [
     instructions: "İnce bulguru rendelenmiş domatesle karıştırıp bulgur yumuşayana kadar yaklaşık 20 dakika bekletin; kaynar su kullanmayın. Rendelenmiş soğanı, ezilmiş sarımsağı, domates ve biber salçasını ekleyip yoğurmaya başlayın. İsot, tuz, zeytinyağı, nar ekşisi ve limon suyunu azar azar ekleyerek karışım kıvam alana kadar 15-20 dakika yoğurun. İnce kıyılmış maydanozu ekleyip kısa süre daha yoğurun. Elinizle sıkarak şekil verin.",
     role: ["side"],
     category: ["carbohydrate"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -387,7 +370,6 @@ export const meals = [
     instructions: "Kırmızı mercimeği yıkayıp suyla birlikte tencereye alın. Mercimekler iyice yumuşayıp suyunu büyük ölçüde çekene kadar pişirin. Ocağı kapatıp ince bulguru ekleyin; kapağı kapalı şekilde 15 dakika dinlendirin. Tavada zeytinyağıyla ince doğranmış soğanı yumuşatın, domates salçasını ekleyip kısa süre kavurun. Bu karışımı mercimekli bulgura ekleyin. Tuz, kimyon ve limon suyunu karıştırın. Ilınınca ince kıyılmış taze soğan ve maydanozu ekleyip yoğurun; küçük köfteler şeklinde sıkın.",
     role: ["helper"],
     category: ["carbohydrate"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -409,7 +391,6 @@ export const meals = [
     instructions: "Kabakları rendeleyip tuzlayın; 10 dakika beklettikten sonra suyunu iyice sıkın. Yumurtaları çırpıp un, ufalanmış beyaz peynir, ince kıyılmış dereotu, maydanoz ve karabiberle karıştırın. Kabakları ekleyip harcı birleştirin. Tavada ayçiçeği yağını ısıtın. Harçtan kaşıkla parçalar alıp tavaya bırakın; mücverlerin iki yüzünü orta ateşte altın rengi olana kadar kızartın. Fazla yağını süzdürüp servis edin.",
     role: ["helper"],
     category: ["fiber"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -437,7 +418,6 @@ export const meals = [
     instructions: "İnce bulguru bir kaba alıp sıcak suyu ekleyin. Üzerini kapatıp 15 dakika şişmeye bırakın. Tavada zeytinyağını ısıtıp ince doğranmış soğanı yumuşatın; domates ve biber salçasını ekleyip 2-3 dakika kavurun. Salçalı karışımı şişen bulgura ekleyin. Tuz, karabiber, pul biber, kimyon, limon suyu ve nar ekşisini karıştırın. Küp doğranmış salatalık ve domatesle ince kıyılmış maydanoz ve marulu ekleyip harmanlayın.",
     role: ["helper"],
     category: ["carbohydrate"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -458,7 +438,6 @@ export const meals = [
     instructions: "Kuru fasulyeyi bir gece önceden bol suda bekletin ve süzün. Tencerede zeytinyağını ısıtıp yemeklik doğranmış soğanı yumuşayana kadar kavurun. Domates ve biber salçasını ekleyip kokusu çıkana kadar kavurun. Fasulyeyi, sıcak suyu ve baharatları ilave edin. Fasulyeler yumuşayana kadar kısık ateşte pişirin; gerekirse pişerken sıcak su ekleyin.",
     role: ["helper"],
     category: ["fiber"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -479,7 +458,6 @@ export const meals = [
     instructions: "Nohudu bir gece önceden bol suda bekletip süzün. Dana etini tencerede kendi suyunu salıp çekene kadar pişirin. Zeytinyağını ve yemeklik doğranmış soğanı ekleyip kavurun. Domates salçasını ilave ederek kısa süre kavurduktan sonra nohudu ve sıcak suyu ekleyin. Nohutlar ve et yumuşayana kadar kısık ateşte pişirin; tuz ve baharatları pişmenin sonuna doğru ekleyin.",
     role: ["main"],
     category: ["protein"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -501,7 +479,6 @@ export const meals = [
     instructions: "Mercimeği yıkayıp süzün. Tencerede zeytinyağını ısıtın; doğranmış soğanı, havucu ve patatesi birkaç dakika kavurun. Mercimeği ve sıcak suyu ekleyin. Sebzeler ve mercimek yumuşayana kadar yaklaşık 25 dakika pişirin. Çorbayı pürüzsüz olana kadar blenderdan geçirin; tuz, kimyon ve karabiberi ekleyip limon suyuyla servis edin.",
     role: ["side"],
     category: ["fiber"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -521,7 +498,6 @@ export const meals = [
     instructions: "Domatesleri rendeleyin veya kabuklarını soyup doğrayın. Tencerede tereyağını eritip ince doğranmış soğanı yumuşatın. Unu ekleyip kokusu çıkana kadar kavurun. Domatesleri ilave edip birkaç dakika pişirin; sıcak suyu yavaşça eklerken karıştırın. Kısık ateşte 15 dakika pişirin, blenderdan geçirin ve sütü ekleyin. Bir taşım kaynatıp tuz ve karabiberle tatlandırın.",
     role: ["side"],
     category: ["fiber"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -541,7 +517,6 @@ export const meals = [
     instructions: "Brokoliyi küçük çiçeklere ayırıp yıkayın. Tencerede tereyağını eritip doğranmış soğanı yumuşatın. Küp doğranmış patatesi, brokoliyi ve sıcak suyu ekleyin. Sebzeler yumuşayana kadar yaklaşık 15 dakika pişirin. Blenderdan geçirin, sütü ekleyip birkaç dakika ısıtın; tuz ve karabiberle tatlandırın.",
     role: ["side"],
     category: ["fiber"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -561,7 +536,6 @@ export const meals = [
     instructions: "Mantarları temizleyip ince dilimleyin, soğanı doğrayın. Tencerede tereyağını eritip soğanı yumuşatın; mantarları ekleyip suyunu salıp çekene kadar pişirin. Unu ilave edip bir dakika kavurun. Sıcak suyu azar azar ekleyerek karıştırın ve 10 dakika pişirin. Sütü ekleyip birkaç dakika daha ısıtın. İsteğe göre çorbayı blenderdan geçirin; tuz ve karabiberle tatlandırın.",
     role: ["side"],
     category: ["fiber"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -582,7 +556,6 @@ export const meals = [
     instructions: "Balkabağını ve havucu küp doğrayın, soğanı ince doğrayın. Tencerede zeytinyağını ısıtıp soğanı yumuşatın. Balkabağı ve havucu ekleyip birkaç dakika kavurun. Sıcak suyu ekleyerek sebzeler yumuşayana kadar yaklaşık 20 dakika pişirin. Blenderdan geçirin, sütü ve baharatları ekleyip kısa süre ısıtın.",
     role: ["side"],
     category: ["fiber"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -600,7 +573,6 @@ export const meals = [
     instructions: "Tarhanayı bir kasede soğuk suyun bir kısmıyla pürüzsüz olana kadar açın. Tencerede tereyağını eritip domates salçasını kısa süre kavurun. Kalan suyu ve açılmış tarhanayı azar azar eklerken sürekli karıştırın. Kaynayana kadar karıştırmayı sürdürün; ardından kısık ateşte 10-15 dakika pişirin. Tuz ve kuru naneyi ekleyip servis edin.",
     role: ["side"],
     category: ["carbohydrate"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -618,7 +590,6 @@ export const meals = [
     instructions: "Havuçları ince dilimleyin; brokoli ve karnabaharı küçük çiçeklere ayırın. Tencereye suyu koyup kaynatın ve sebzeleri suya değmeyecek buhar sepetine yerleştirin. Önce havuçları 5 dakika buharda pişirin, ardından brokoli ve karnabaharı ekleyip sebzeler yumuşayıp diri kalana kadar yaklaşık 10-15 dakika daha pişirin. Tuz ve limon suyuyla servis edin.",
     role: ["helper"],
     category: ["fiber"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -638,7 +609,6 @@ export const meals = [
     instructions: "Soğanı zeytinyağında yumuşayana kadar kavurun. Küp doğranmış domatesi ekleyip birkaç dakika pişirin. Doğranmış kabakları ve yıkanmış pirinci ilave edin. Sıcak suyu ve tuzu ekleyip tencerenin kapağını kapatın. Kabaklar ve pirinç yumuşayana kadar kısık ateşte yaklaşık 20 dakika pişirin; kuru naneyi ekleyin.",
     role: ["helper"],
     category: ["fiber"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -659,7 +629,6 @@ export const meals = [
     instructions: "Fasulyelerin uçlarını temizleyip ortadan ikiye kesin. Tencerede zeytinyağını ısıtıp doğranmış soğanı yumuşatın. Domates salçasını ekleyip kısa süre kavurun. Fasulyeleri ve rendelenmiş domatesi ilave ederek karıştırın. Sıcak su, tuz, şeker ve karabiberi ekleyin; kapağı kapalı şekilde fasulyeler yumuşayana kadar kısık ateşte yaklaşık 35-45 dakika pişirin.",
     role: ["helper"],
     category: ["fiber"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -679,7 +648,6 @@ export const meals = [
     instructions: "Ispanakları bol suyla birkaç kez yıkayıp doğrayın. Tencerede zeytinyağını ısıtıp yemeklik doğranmış soğanı kavurun. Domates salçasını ekleyip kısa süre kavurduktan sonra ıspanakları ilave edin. Yıkanmış pirinci, sıcak suyu, tuzu ve karabiberi ekleyin. Kapağı kapalı şekilde pirinçler yumuşayana kadar yaklaşık 15-20 dakika pişirin.",
     role: ["helper"],
     category: ["fiber"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -700,7 +668,6 @@ export const meals = [
     instructions: "Kerevizleri soyup küp doğrayın ve kararmaması için limonlu suda bekletin. Tencerede zeytinyağını ısıtıp doğranmış soğanı ve havucu birkaç dakika kavurun. Patates ve kerevizi ekleyin. Portakal suyu, sıcak su ve tuzu ilave edin. Kapağı kapalı şekilde sebzeler yumuşayana kadar kısık ateşte yaklaşık 30-35 dakika pişirin; ılık veya soğuk servis edin.",
     role: ["helper"],
     category: ["fiber"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -721,7 +688,6 @@ export const meals = [
     instructions: "Biberleri ince doğrayın, domatesleri rendeleyin veya küçük küpler halinde kesin. Tavada zeytinyağı ve tereyağını ısıtıp biberleri yumuşayana kadar kavurun. Domatesleri ve tuzu ekleyin; suyunun bir kısmı çekilene kadar 6-8 dakika pişirin. Yumurtaları kırıp hafifçe karıştırın ve yumurtalar istediğiniz kıvama gelene kadar pişirin. Karabiber ve pul biberle servis edin.",
     role: ["main"],
     category: ["protein"],
-    canCombine: false,
     canHaveSide: false,
     canSA: true,
     image: ""
@@ -738,7 +704,6 @@ export const meals = [
     instructions: "Sucuğu ince dilimleyip tavada yağ eklemeden kısa süre pişirin. Ekmek dilimlerinin iç yüzlerine kaşar peyniri ve sucukları paylaştırıp sandviçleri kapatın. Dış yüzlerine ince bir kat tereyağı sürün. Tost makinesinde ekmekler kızarıp kaşar eriyene kadar yaklaşık 4-6 dakika pişirin.",
     role: ["helper"],
     category: ["carbohydrate"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -759,7 +724,6 @@ export const meals = [
     instructions: "Patatesleri soyup iri küpler halinde doğrayın. Tencerede zeytinyağını ısıtıp doğranmış soğan ve biberi yumuşayana kadar kavurun. Domates salçasını ekleyip bir dakika kavurun. Patatesleri ve sıcak suyu ilave edin. Kapağı kapalı şekilde patatesler yumuşayana kadar kısık ateşte yaklaşık 25 dakika pişirin. Tuz ve baharatları ekleyip birkaç dakika dinlendirin.",
     role: ["helper"],
     category: ["carbohydrate"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -776,7 +740,6 @@ export const meals = [
     instructions: "Antrikotları pişirmeden önce buzdolabından çıkarıp 20-30 dakika bekletin ve yüzeylerini kâğıt havluyla kurulayın. Tavayı iyice ısıtın. Etleri zeytinyağıyla hafifçe yağlayıp tuz ve karabiberle tatlandırın. Kalınlıklarına göre her yüzünü yaklaşık 2-4 dakika yüksek ateşte mühürleyin. Tavadan aldıktan sonra kesmeden önce 5 dakika dinlendirin.",
     role: ["main"],
     category: ["protein"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -796,7 +759,6 @@ export const meals = [
     instructions: "Bonfileleri kâğıt havluyla kurulayın, tuz ve karabiberle tatlandırın. Tavayı yüksek ateşte iyice ısıtıp zeytinyağını ekleyin. Etleri kalınlıklarına göre her yüzünü yaklaşık 2-4 dakika pişirip mühürleyin. Ateşi kısın; tereyağı ve ince kıyılmış sarımsağı tavaya ekleyin. Köpüren tereyağını kaşıkla etlerin üzerine gezdirin. İnce kıyılmış maydanozu ekleyip etleri tavadan alın ve 5 dakika dinlendirin.",
     role: ["main"],
     category: ["protein"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -816,7 +778,6 @@ export const meals = [
     instructions: "Levrek filetolarını temizleyip kâğıt havluyla kurulayın. Zeytinyağı, limon suyu, ezilmiş sarımsak, kekik, tuz ve karabiberi karıştırıp balıklara sürün. Izgarayı iyice ısıtıp hafifçe yağlayın. Filetoları derili tarafı alta gelecek şekilde yerleştirip ilk birkaç dakika çevirmeden pişirin. Balıkları nazikçe çevirin ve etleri opaklaşıp kolayca ayrılana kadar diğer yüzlerini de pişirin. Servisten önce 2-3 dakika dinlendirin.",
     role: ["main"],
     category: ["protein"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -836,7 +797,6 @@ export const meals = [
     instructions: "Fırını 200°C'ye ısıtın. Somon filetolarını fırın kâğıdı serilmiş tepsiye yerleştirin. Zeytinyağı, limon suyu, ezilmiş sarımsak, tuz ve karabiberi karıştırıp balıkların üzerine sürün. İnce kıyılmış dereotunu serpin. Somonları kalınlıklarına göre yaklaşık 15-20 dakika, içleri opaklaşıp kolayca ayrılana kadar pişirin.",
     role: ["main"],
     category: ["protein"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -851,7 +811,6 @@ export const meals = [
     instructions: "Şinitzelleri paketteki saklama ve pişirme talimatına göre hazırlayın. Tavada pişirmeye uygunsa yağı orta ateşte ısıtın. Şinitzelleri tavaya yerleştirip iki yüzünü de altın rengi olana ve içi tamamen pişene kadar çevirerek pişirin.",
     role: ["main"],
     category: ["protein"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -866,7 +825,6 @@ export const meals = [
     instructions: "Cordon Bleu ürünlerini paketteki talimata göre, gerekiyorsa buzdolabında çözdürün. Tavada pişirmeye uygunsa yağı orta ateşte ısıtın. Ürünleri sık sık çevirerek dışı kızarıp içi tamamen ısınana ve pişene kadar pişirin. İçi dolgulu ürünlerde ambalajdaki pişirme süresini ve yöntemini esas alın.",
     role: ["main"],
     category: ["protein"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -881,7 +839,6 @@ export const meals = [
     instructions: "Chicken tenders ürünlerini ambalajındaki pişirme talimatına göre hazırlayın. Tavada pişirmeye uygunsa yağı orta ateşte ısıtın. Parçaları tavaya tek sıra halinde koyup ara sıra çevirerek dışı çıtır, içi tamamen pişmiş olana kadar pişirin.",
     role: ["main"],
     category: ["protein"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -896,7 +853,6 @@ export const meals = [
     instructions: "Pane balığı ambalajındaki pişirme talimatına göre hazırlayın. Tavada pişirmeye uygunsa yağı orta ateşte ısıtın. Filetoları tavaya yerleştirip kaplaması kızarana ve balık içi tamamen pişene kadar iki yüzünü de çevirerek pişirin.",
     role: ["main"],
     category: ["protein"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -910,7 +866,6 @@ export const meals = [
     instructions: "Pizzayı ambalajından çıkarın ve pakette belirtilen fırın sıcaklığı ile pişirme süresini uygulayın. Peynir eriyip kenarları kızarınca fırından çıkarın. Dilimlemeden önce 2 dakika dinlendirin.",
     role: ["main"],
     category: ["carbohydrate"],
-    canCombine: false,
     canHaveSide: false,
     canSA: true,
     image: ""
@@ -930,7 +885,6 @@ export const meals = [
     instructions: "Tencerede zeytinyağını ısıtıp domates salçasını kısa süre kavurun. Sıcak suyu veya tavuk suyunu ekleyip kaynatın. Arpa şehriyeyi ilave edin ve ara sıra karıştırarak yumuşayana kadar yaklaşık 10-12 dakika pişirin. Tuz, karabiber ve kuru naneyi ekleyip sıcak servis edin.",
     role: ["side"],
     category: ["carbohydrate"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -955,7 +909,6 @@ export const meals = [
     instructions: "Fırını 180°C'ye ısıtın. Tavada zeytinyağıyla ince doğranmış soğanı kavurun. Kıymayı ekleyip rengi dönene kadar pişirin; domates salçasını ve rendelenmiş domatesi ekleyip 10 dakika kısık ateşte pişirin. Beşamel için tereyağını eritip unu ekleyin ve bir dakika kavurun. Sütü azar azar ekleyerek pürüzsüz ve koyu bir sos elde edene kadar karıştırın; tuz ve karabiberle tatlandırın. Fırın kabına biraz beşamel sürün, lazanya yapraklarını dizin; kıymalı harç ve beşamelden katlar oluşturarak malzemeleri bitirin. Üzerine rendelenmiş kaşarı serpin. Lazanya yaprakları yumuşayıp üstü kızarana kadar yaklaşık 30-35 dakika pişirin; dilimlemeden önce 10 dakika dinlendirin.",
     role: ["main"],
     category: ["carbohydrate"],
-    canCombine: false,
     canHaveSide: false,
     canSA: true,
     image: ""
@@ -978,7 +931,6 @@ export const meals = [
     instructions: "Ilık su, maya ve şekeri karıştırıp birkaç dakika bekletin. Un ve tuzu ekleyip yumuşak bir hamur yoğurun; zeytinyağını ekleyerek toparlayın ve üzeri kapalı şekilde 40 dakika mayalandırın. İç harcı için iki seçenekten yalnızca birini kullanın: kıymalı pide için kıymayı doğranmış soğan, domates ve biberle tavada pişirin; peynirli pide için peyniri ince kıyılmış maydanozla karıştırın. Hamuru iki parçaya ayırıp oval şekilde açın, seçtiğiniz 150 g iç harcını paylaştırın ve kenarlarını içe kıvırın. Önceden ısıtılmış 220°C fırında kenarları kızarana kadar yaklaşık 12-15 dakika pişirin.",
     role: ["main"],
     category: ["carbohydrate"],
-    canCombine: false,
     canHaveSide: false,
     canSA: true,
     image: ""
@@ -1001,7 +953,6 @@ export const meals = [
     instructions: "Kapya biberi çok ince kıyıp suyunu sıkın. Kuzu kıyma, biber, pul biber, isot, tuz ve karabiberi yapışkan bir kıvam alana kadar iyice yoğurun. Üzerini kapatıp buzdolabında 30 dakika dinlendirin. Harcı ikiye bölüp yassı şişlere veya uzun yassı kebap şekline getirin. İyice ısıtılmış ızgarada veya döküm tavada çevirerek tamamen pişirin. İnce piyazlık soğanı sumak ve maydanozla harmanlayıp kebapları lavaşla servis edin.",
     role: ["main"],
     category: ["protein"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1023,7 +974,6 @@ export const meals = [
     instructions: "Kıymayı ezilmiş sarımsak, tuz ve karabiberle yoğurup uzun köfteler hazırlayın. Köfteleri tavada veya ızgarada tamamen pişirin. Lavaşlara sarıp ruloları 3-4 cm kalınlığında dilimleyin ve fırın kabına dizin. Tereyağını küçük tavada eritip salçayı ve pul biberi ekleyin; biraz sıcak suyla açın. Sosu beytinin üzerine gezdirip 200°C fırında 8-10 dakika ısıtın. Sarımsaklı yoğurtla servis edin.",
     role: ["main"],
     category: ["protein"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1046,7 +996,6 @@ export const meals = [
     instructions: "Pirinçleri yıkayıp süzün. Kıymayı pirinç, rendelenmiş soğanın yarısı, tuz ve karabiberle yoğurun. Küçük köfteler yapıp una bulayın. Tencerede yağı ısıtıp kalan soğanı kavurun; salçayı ekleyip kısa süre kavurmaya devam edin. Küp doğranmış patates ve havucu ekleyin, sıcak suyu ilave edip kaynatın. Köfteleri tencereye bırakıp kısık ateşte sebzeler ve köfteler pişene kadar yaklaşık 25-30 dakika pişirin.",
     role: ["main"],
     category: ["protein"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1068,7 +1017,6 @@ export const meals = [
     instructions: "Tavuk göğsünü ve küçük doğranmış havucu suda tamamen pişene kadar haşlayın. Tavuğu çıkarıp didikleyin. Pirinci süzülen tavuk suyuna ekleyip yumuşayana kadar pişirin. Bir kasede yumurta sarısı, un ve limon suyunu çırpın. Sıcak çorbadan birkaç kaşık alıp karışıma yavaşça ekleyerek ılıştırın. Terbiyeyi tencereye azar azar dökerken sürekli karıştırın; didiklenmiş tavuğu ekleyip kaynatmadan birkaç dakika ısıtın. Tuz, karabiber ve maydanozla tamamlayın.",
     role: ["side"],
     category: ["protein"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1088,7 +1036,6 @@ export const meals = [
     instructions: "Mantıyı paketteki haşlama talimatına göre tuzlu suda pişirin; paket farklı bir süre veriyorsa onu uygulayın. Sarımsağı ezip yoğurtla karıştırın. Küçük bir tavada tereyağını eritip salçayı ve pul biberi kısa süre kavurun. Pişen mantıyı süzüp sarımsaklı yoğurt ve tereyağlı salçalı sosla servis edin.",
     role: ["main"],
     category: ["carbohydrate"],
-    canCombine: false,
     canHaveSide: false,
     canSA: true,
     image: ""
@@ -1108,7 +1055,6 @@ export const meals = [
     instructions: "Domatesleri rendeleyin. Küçük bir tavada tereyağının yarısını eritip salçayı kavurun; rendelenmiş domatesi, sıcak suyu ve tuzu ekleyerek koyu bir sos olana kadar pişirin. Ekmek parçalarını tabaklara paylaştırın. Döneri ambalajındaki talimata göre tavada ısıtıp ekmeklerin üzerine koyun. Domates sosunu dönerin üzerine gezdirin. Kalan tereyağını eritip köpürterek üzerine dökün ve yoğurtla servis edin.",
     role: ["main"],
     category: ["protein"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1122,7 +1068,6 @@ export const meals = [
     instructions: "Seçtiğiniz et veya tavuk döneri ambalajındaki saklama ve pişirme talimatına göre hazırlayın. Tavada pişirmeye uygunsa orta ateşte ara sıra karıştırarak tamamen ısınana ve pişene kadar çevirin. Sıcak servis edin.",
     role: ["main"],
     category: ["protein"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1143,7 +1088,6 @@ export const meals = [
     instructions: "Marul, roka ve maydanozu yıkayıp iyice kurulayın. Marulu elinizle parçalayıp yeşillikleri servis kasesine alın. Salatalık ve domatesi doğrayıp ekleyin. Limon suyu, zeytinyağı ve tuzu karıştırıp salataya servis etmeden hemen önce dökün.",
     role: ["side"],
     category: ["fiber"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1166,7 +1110,6 @@ export const meals = [
     instructions: "Yeşil mercimeği yıkayıp yumuşayana kadar haşlayın ve süzün. Kuskus makarnayı paketteki süreye göre haşlayıp süzün, soğuk sudan geçirin. Mercimek ve kuskus soğuyunca mısır, küçük doğranmış turşu, taze soğan ve maydanozu ekleyin. Limon suyu, zeytinyağı, tuz ve karabiberi karıştırıp salataya ekleyin. Harmanlayıp soğuk servis edin.",
     role: ["side"],
     category: ["carbohydrate"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1187,7 +1130,6 @@ export const meals = [
     instructions: "Domates, salatalık, yeşil biber ve soğanı küçük küpler halinde doğrayın. Maydanozu ince kıyıp sebzelere ekleyin. Limon suyu, zeytinyağı ve tuzu karıştırın. Salatayı sulanmaması için soslayıp hemen servis edin.",
     role: ["side"],
     category: ["fiber"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1210,7 +1152,6 @@ export const meals = [
     instructions: "Domates, salatalık, biber ve soğanı çok küçük küpler halinde doğrayın. Maydanozu ince kıyıp sebzelere ekleyin. Nar ekşisi, zeytinyağı, sumak ve tuzu karıştırıp salataya ekleyin. Cevizleri iri parçalar halinde kırıp üzerine serpin ve servis etmeden hemen önce harmanlayın.",
     role: ["side"],
     category: ["fiber"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1237,7 +1178,6 @@ export const meals = [
     instructions: "Tavuk göğsünü küçük parçalara doğrayın. Soya sosu, bal, su, mısır nişastası, pirinç sirkesi, ezilmiş sarımsak ve rendelenmiş zencefili karıştırın. Tavada ayçiçeği yağının yarısını ısıtıp tavuğu tamamen pişirin. Hazırladığınız sosu ekleyip koyulaşana kadar karıştırın, sonra tavuğu tavadan alın. Kalan yağda çırpılmış yumurtayı pişirip küçük parçalara ayırın. Havuç ve bezelyeyi ekleyip birkaç dakika soteleyin. Soğuk pirinci ve soya sosunu ekleyerek yüksek ateşte karıştırın. Tavuğu tekrar tavaya alın; susam yağı ve doğranmış taze soğanı ekleyip harmanlayarak servis edin.",
     role: ["main"],
     category: ["carbohydrate"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1265,7 +1205,6 @@ export const meals = [
     instructions: "Tavuk göğsünü küçük parçalara doğrayın. Yer fıstığı ezmesi, hindistan cevizi sütü, soya sosu, limon suyu, bal, sıcak su, ezilmiş sarımsak ve rendelenmiş zencefili pürüzsüz olana kadar karıştırın. Tavada ayçiçeği yağının yarısını ısıtıp tavuğu tamamen pişirin. Satay sosunu ekleyip tavukları sosla kaplayın; birkaç dakika kısık ateşte pişirin ve tavadan alın. Kalan yağda çırpılmış yumurtayı pişirip küçük parçalara ayırın. Havuç ve bezelyeyi ekleyip birkaç dakika soteleyin. Soğuk pirinci ve kalan soya sosunu ekleyerek yüksek ateşte karıştırın. Tavuğu tekrar tavaya alın; susam yağı ve doğranmış taze soğanı ekleyip harmanlayarak servis edin.",
     role: ["main"],
     category: ["carbohydrate"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1282,7 +1221,6 @@ export const meals = [
     instructions: "Pane kalamarı dondurulmuşsa ambalaj talimatına göre çözdürün veya donmuş halde pişirin. Tavada pişirmeye uygunsa yağı ısıtıp kalamarları az miktarda olacak şekilde tavaya koyun. Kaplaması altın rengi ve içi tamamen pişmiş olana kadar ambalajda belirtilen süre boyunca pişirin. Fazla yağını süzdürüp tarator sos ve limonla servis edin.",
     role: ["main"],
     category: ["protein"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1297,7 +1235,6 @@ export const meals = [
     instructions: "Mozzarella sticks ürünlerini donmuş halde tutun ve ambalajındaki pişirme talimatını izleyin. Tavada pişirmeye uygunsa yağı orta ateşte ısıtın. Ürünleri tavaya tek sıra halinde koyup kaplaması kızarana kadar ara sıra çevirin. Peynir dışarı akmadan sıcak servis edin.",
     role: ["side"],
     category: ["protein"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1312,7 +1249,6 @@ export const meals = [
     instructions: "Soğan halkalarını ambalajındaki pişirme talimatına göre hazırlayın. Tavada pişirmeye uygunsa yağı ısıtıp halkaları tek sıra halinde tavaya dizin. Ara sıra çevirerek dışı çıtır ve altın rengi olana kadar pişirin. Sıcak servis edin.",
     role: ["side"],
     category: ["carbohydrate"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1331,7 +1267,6 @@ export const meals = [
     instructions: "Pinsa tabanının üzerine domates sosunu yayın. Rendelenmiş kaşar peynirini ve ince dilimlenmiş domatesleri ekleyin. Kuru kekik serpip zeytinyağını gezdirin. Pinsa tabanının ambalajındaki sıcaklık ve süre talimatına göre, peynir eriyip kenarları kızarana kadar fırında pişirin.",
     role: ["helper"],
     category: ["carbohydrate"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1352,7 +1287,6 @@ export const meals = [
     instructions: "Fırını hamurun ambalajında belirtilen sıcaklığa göre önceden ısıtın. Hamuru tepsiye yayın ve üzerine crème fraîche'i ince bir tabaka halinde sürün. İnce doğranmış soğanı, dilimlenmiş mantarı, küçük doğranmış kırmızı biberi ve bacon parçalarını hamurun üzerine dağıtın. Kaşar peynirini ve karabiberi ekleyin. Hamurun ambalajındaki süre boyunca, kenarları çıtırlaşıp üst malzemeler pişene kadar fırında pişirin.",
     role: ["main"],
     category: ["carbohydrate"],
-    canCombine: false,
     canHaveSide: false,
     canSA: true,
     image: ""
@@ -1373,7 +1307,6 @@ export const meals = [
     instructions: "Karnabahar kullanıyorsanız çiçeklere ayırıp diri kalacak şekilde 5-6 dakika haşlayın ve iyice süzün. Kabak kullanıyorsanız dilimleyip suyunu bırakması için kısa süre tuzlayın, ardından kurulayın. Patates kullanıyorsanız ince dilimleyip 5 dakika haşlayın. Beşamel için tereyağını eritip unu kokusu çıkana kadar kavurun; sütü azar azar ekleyerek koyulaşana kadar karıştırın. Tuz, karabiber ve muskatı ekleyin. Seçtiğiniz sebzeyi fırın kabına alın, beşameli üzerine dökün ve kaşar peynirini serpin. 200°C fırında üstü kızarana kadar yaklaşık 20 dakika pişirin.",
     role: ["helper"],
     category: ["carbohydrate"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1396,7 +1329,6 @@ export const meals = [
     instructions: "Patlıcanları alacalı soyup boyuna yarın; tuzlu suda 15 dakika bekletip kurulayın. Üzerlerine zeytinyağının bir kısmını sürüp 200°C fırında yumuşayana kadar yaklaşık 25 dakika pişirin. Kalan yağda doğranmış soğan ve biberi kavurun. Kıymayı ekleyip rengi dönene kadar pişirin; doğranmış domates, salça, sarımsak, tuz ve karabiberi ekleyip 5 dakika daha pişirin. Patlıcanların ortasını açıp harcı paylaştırın. Sıcak suyu fırın kabına ekleyip 190°C fırında yaklaşık 20 dakika pişirin.",
     role: ["main"],
     category: ["protein"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1418,7 +1350,6 @@ export const meals = [
     instructions: "Patlıcanları küp doğrayıp tuzlu suda 15 dakika bekletin, durulayıp kurulayın. Tavada zeytinyağının yarısıyla patlıcanları yumuşayıp hafif renk alana kadar pişirin ve fırın kabına alın. Aynı tavada kalan yağla soğan ve biberi kavurun. Kıymayı ekleyip pişirin; salça, doğranmış domates, tuz ve karabiberi ilave edip birkaç dakika daha kavurun. Harcı patlıcanların üzerine yayın, sıcak suyu ekleyin ve 190°C fırında yaklaşık 25 dakika pişirin.",
     role: ["main"],
     category: ["protein"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1440,7 +1371,6 @@ export const meals = [
     instructions: "Patlıcanları alacalı soyup boyuna yarın; tuzlu suda 15 dakika bekletip kurulayın. Zeytinyağının bir kısmıyla tavada veya fırında yumuşatın. Kalan yağda ince doğranmış soğanı ve biberi yumuşayana kadar kavurun. Sarımsak, doğranmış domates, tuz ve şekeri ekleyip domates suyunu çekene kadar pişirin. Harcı patlıcanların içine doldurun. Sıcak suyu ekleyip kapağı kapalı şekilde kısık ateşte yaklaşık 25 dakika pişirin. Soğuduktan sonra maydanozla servis edin.",
     role: ["helper"],
     category: ["fiber"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1461,7 +1391,6 @@ export const meals = [
     instructions: "Pırasaları ve havucu yıkayıp verev doğrayın. Tencerede zeytinyağını ısıtıp soğanı yumuşatın; havuç ve pırasayı ekleyip birkaç dakika kavurun. Yıkanmış pirinç, sıcak su, limon suyu, şeker ve tuzu ekleyin. Kapağı kapalı şekilde kısık ateşte sebzeler yumuşayana kadar yaklaşık 25 dakika pişirin. Ilık veya soğuk servis edin.",
     role: ["helper"],
     category: ["fiber"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1484,7 +1413,6 @@ export const meals = [
     instructions: "Enginarları limonlu suda bekletin. Soğanı ince doğrayın; havuç ve patatesi küçük küpler halinde kesin. Tencerede zeytinyağını ısıtıp soğan ve havucu birkaç dakika kavurun. Patates, bezelye ve enginarları ekleyin. Sıcak su, limon suyu, şeker ve tuzu ilave edin. Kapağı kapalı şekilde sebzeler yumuşayana kadar kısık ateşte yaklaşık 25-30 dakika pişirin. Dereotuyla tamamlayıp ılık veya soğuk servis edin.",
     role: ["helper"],
     category: ["fiber"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1507,7 +1435,6 @@ export const meals = [
     instructions: "Karnabaharı çiçeklere ayırıp tuzlu suda 5-6 dakika hafif diri kalacak şekilde haşlayın ve iyice süzün. Yumurtaları süt, tuz ve karabiberle çırpın. Karnabaharları önce una, sonra yumurtalı karışıma ve galeta ununa bulayın. Ayçiçeği yağını tavada ısıtıp karnabaharları partiler halinde altın rengi olana kadar kızartın. Sarımsağı ezip yoğurtla karıştırın ve yanında servis edin.",
     role: ["helper"],
     category: ["fiber"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1529,7 +1456,6 @@ export const meals = [
     instructions: "Patlıcanı küp doğrayıp tuzlu suda bekletin; ardından tüm sebzeleri kurulayın. Patates, patlıcan, kabak ve biberleri ayrı ayrı, kızgın yağda yumuşayıp renk alana kadar kızartın ve fazla yağını süzdürün. Domatesi rendeleyip ezilmiş sarımsak ve tuzla tavada koyulaşana kadar pişirin. Sebzeleri domates sosuyla harmanlayıp sarımsaklı yoğurtla servis edin.",
     role: ["helper"],
     category: ["fiber"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1547,7 +1473,6 @@ export const meals = [
     instructions: "Patatesleri soyup eşit büyüklükte doğrayın. Tuzlu suda tamamen yumuşayana kadar yaklaşık 20 dakika haşlayıp süzün. Patatesleri sıcakken ezin. Tereyağı ve ılık sütü azar azar ekleyerek pürüzsüz olana kadar karıştırın. Tuz ve karabiberle tatlandırıp sıcak servis edin.",
     role: ["side"],
     category: ["carbohydrate"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1569,7 +1494,6 @@ export const meals = [
     instructions: "Tencerede zeytinyağını ısıtıp dana etini suyunu salıp çekene kadar kavurun. Doğranmış soğan ve biberi ekleyip yumuşatın. Salçayı ilave edip kısa süre kavurun. İri doğranmış patatesleri ve sıcak suyu ekleyin. Kapağı kapalı şekilde et ve patatesler yumuşayana kadar kısık ateşte yaklaşık 35-45 dakika pişirin. Tuz ve baharatları ekleyip sıcak servis edin.",
     role: ["main"],
     category: ["protein"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1592,7 +1516,6 @@ export const meals = [
     instructions: "Pirinçleri yıkayıp süzün. Soğanı zeytinyağında yumuşatın; salçayı ekleyip kısa süre kavurun. Pirinç, küçük doğranmış domates, maydanoz, kuru nane, tuz ve karabiberi ekleyip karıştırın. Biberlerin içini temizleyip harçla gevşekçe doldurun ve kapak olarak domates parçası kullanın. Tencereye dizip sıcak suyu ekleyin. Kapağı kapalı şekilde pirinç yumuşayana kadar kısık ateşte yaklaşık 35-40 dakika pişirin.",
     role: ["helper"],
     category: ["carbohydrate"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1617,7 +1540,6 @@ export const meals = [
     instructions: "Salamura yaprakları tuzunu azaltmak için sıcak suda kısa süre bekletip süzün. Soğanı zeytinyağında yumuşatın; dolmalık fıstık, yıkanmış pirinç ve kuş üzümünü ekleyip birkaç dakika kavurun. Maydanoz, dereotu, nane, yenibahar ve tuzu ekleyin. Harçtan az miktarda yaprağın içine koyup kenarlarını kapatarak sarın. Tencereye sıkıca dizin, limon suyu ve sıcak suyu ekleyin. Üzerine tabak kapatıp kısık ateşte pirinç yumuşayana kadar yaklaşık 35-40 dakika pişirin.",
     role: ["helper"],
     category: ["carbohydrate"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1631,7 +1553,6 @@ export const meals = [
     instructions: "Böreği ambalajından çıkarın ve pakette belirtilen fırın sıcaklığı ile pişirme süresini uygulayın. Üzeri kızarıp içi tamamen ısındığında fırından çıkarıp dilimleyin.",
     role: ["main"],
     category: ["carbohydrate"],
-    canCombine: false,
     canHaveSide: false,
     canSA: true,
     image: ""
@@ -1649,7 +1570,6 @@ export const meals = [
     instructions: "Beyaz peyniri ezip ince kıyılmış maydanozla karıştırın. Yufkaları üst üste koyup üçgen parçalara kesin. Her parçanın geniş ucuna az miktarda peynirli harç koyun, kenarlarını içe katlayıp sıkıca sarın ve uç kısmını yumurta ile kapatın. Ayçiçeği yağını tavada ısıtıp börekleri partiler halinde iki yüzü de altın rengi olana kadar kızartın. Fazla yağını süzdürüp sıcak servis edin.",
     role: ["helper"],
     category: ["carbohydrate"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1671,7 +1591,6 @@ export const meals = [
     instructions: "Patlıcanı alacalı soyup küp doğrayın ve tuzlu suda 15 dakika bekletin; ardından kurulayın. Patlıcan, kabak ve biberi ayrı ayrı kızgın yağda yumuşayıp hafifçe kızarana kadar pişirin ve fazla yağını süzdürün. Domatesi rendeleyip ezilmiş sarımsakla tavada koyulaşana kadar pişirin; tuz ve baharatları ekleyin. Kızarmış sebzeleri domates sosuyla harmanlayıp soğuk veya ılık servis edin.",
     role: ["side"],
     category: ["fiber"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1693,7 +1612,6 @@ export const meals = [
     instructions: "Makarnayı tuzlu suda pakette yazan süreden 2 dakika daha az haşlayıp süzün. Tereyağını eritip unu kokusu çıkana kadar kavurun. Sütü azar azar ekleyip topaklanmaması için çırpın; koyulaşınca tuz ve karabiberi ekleyin. Makarnayı sosla karıştırıp fırın kabına alın, üzerine kaşar peyniri serpin. Önceden ısıtılmış 200 °C fırında üzeri kızarana kadar yaklaşık 20 dakika pişirin.",
     role: ["main"],
     category: ["carbohydrate"],
-    canCombine: false,
     canHaveSide: false,
     canSA: true,
     image: ""
@@ -1710,7 +1628,6 @@ export const meals = [
     instructions: "Pirinci nişastası azalana kadar yıkayıp süzün. Tencerede tereyağını eritip pirinci 2-3 dakika kavurun. Sıcak suyu ve tuzu ekleyip kapağı kapalı şekilde kısık ateşte suyunu çekene kadar pişirin. Süzülmüş garnitürü pilava ekleyip nazikçe karıştırın. Kapağı kapalı olarak 10 dakika demlendirip servis edin.",
     role: ["helper"],
     category: ["carbohydrate"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1731,7 +1648,6 @@ export const meals = [
     instructions: "Pirinci yıkayıp 20 dakika ılık suda bekletin. Yağı tencerede kızdırıp dana etini renk alana kadar kavurun. İnce doğranmış soğanı ve jülyen doğranmış havucu ekleyip birkaç dakika daha kavurun. Tuz ve kimyonu ekleyin; üzerine süzülmüş pirinci yayın ve karıştırmayın. Sıcak suyu ekleyip ortasına bütün sarımsak başını yerleştirin. Kapağı kapalı olarak kısık ateşte pirinç suyunu çekene kadar pişirin. 10 dakika dinlendirip servis öncesi karıştırın.",
     role: ["main"],
     category: ["carbohydrate"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1754,7 +1670,6 @@ export const meals = [
     instructions: "Mercimek, bulgur ve pirinci yıkayıp süzün. Tencerede tereyağını eritip ince doğranmış soğanı yumuşayana kadar kavurun. Domates ve biber salçasını ekleyip kısa süre kavurun. Bakliyatları, sıcak suyu ve tuzu ekleyin; kısık ateşte hepsi yumuşayana kadar yaklaşık 30 dakika pişirin. Ayrı bir tavada kuru naneyi ve pul biberi az tereyağıyla ısıtıp çorbaya ekleyin. Taneli dokusunu koruyarak sıcak servis edin.",
     role: ["side"],
     category: ["fiber"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1774,7 +1689,6 @@ export const meals = [
     instructions: "Pirinci suyla birlikte tencereye alın ve yumuşayana kadar pişirin. Yoğurt, yumurta sarısı ve unu ayrı bir kapta pürüzsüz olana kadar çırpın. Pirincin sıcak suyundan birkaç kaşık alıp yoğurtlu karışıma yavaşça ekleyerek ılıştırın. Karışımı tencereye ince akıtarak ve sürekli karıştırarak ekleyin. Kısık ateşte, kesilmemesi için harlı kaynatmadan 5 dakika pişirin. Tereyağında naneyi kısa süre ısıtıp üzerine dökün.",
     role: ["side"],
     category: ["protein"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1794,7 +1708,6 @@ export const meals = [
     instructions: "Tavuğu suda tamamen pişene kadar haşlayın ve didikleyin; haşlama suyunu ayırın. Ekmek içini biraz tavuk suyuyla yumuşatın. Ceviz ve sarımsağı rondodan geçirin; ekmek içini ekleyip tavuk suyuyla sürülebilir kıvama getirin. Didiklenmiş tavukla karıştırıp tuzunu ayarlayın. Zeytinyağını toz kırmızı biberle ısıtıp üzerine gezdirin. Soğuk servis edin.",
     role: ["helper"],
     category: ["protein"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1815,7 +1728,6 @@ export const meals = [
     instructions: "Beyaz peyniri ve lor peynirini çatalla ezin. Ceviz ve bademi ince kıyın; dereotu ve maydanozu doğrayın. Sarımsağı ezip peynirlerle, kuruyemişlerle, yeşilliklerle ve zeytinyağıyla karıştırın. Servis etmeden önce buzdolabında en az 20 dakika dinlendirin.",
     role: ["side"],
     category: ["protein"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1829,7 +1741,6 @@ export const meals = [
     instructions: "Paketi açıp patlıcan ezmesini servis tabağına alın. İsteğe göre soğuk servis edin.",
     role: ["side"],
     category: ["fiber"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1848,7 +1759,6 @@ export const meals = [
     instructions: "Patates ve havucu yumuşayana kadar haşlayıp soğutun, ardından küçük küpler halinde doğrayın. Bezelyeyi süzüp turşuyu küp doğrayın. Tüm malzemeleri mayonez ve tuzla nazikçe karıştırın. Servis etmeden önce buzdolabında en az 30 dakika dinlendirin.",
     role: ["side"],
     category: ["carbohydrate"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1871,7 +1781,6 @@ export const meals = [
     instructions: "Tahin, limon suyu, su, ezilmiş sarımsak, tuz ve kimyonu pürüzsüz bir sos olana kadar çırpın. Haşlanmış fasulyeleri sosla karıştırıp servis tabağına alın. Domatesi ve soğanı doğrayıp üzerine ekleyin. Haşlanmış yumurtaları dilimleyin, piyazın üzerine yerleştirip maydanozla servis edin.",
     role: ["side"],
     category: ["fiber"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1893,7 +1802,6 @@ export const meals = [
     instructions: "Patatesleri ince kibrit çöpü şeklinde doğrayıp yıkayın ve iyice kurulayın. Kızgın ayçiçeği yağında altın rengi olana kadar kızartıp süzün. Eti ince şeritler halinde kesin; tereyağında yüksek ateşte suyunu salıp çekene kadar pişirin, tuz ve karabiber ekleyin. Rendelenmiş domatesi küçük bir tavada koyulaşana kadar pişirin. Sarımsağı yoğurda karıştırın. Servis tabağına önce patatesleri, sonra sarımsaklı yoğurdu ve eti koyup domates sosunu üzerine gezdirin.",
     role: ["main"],
     category: ["protein"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1917,7 +1825,6 @@ export const meals = [
     instructions: "Soğanı, kapya biberi, yeşil biberi, maydanozu ve sarımsağı çok ince doğrayın. Kıyma, salça ve baharatlarla birlikte iyice yoğurun. Harcı hafifçe yağlanmış küçük bir fırın tepsisine bastırarak yayın. Üzerine dilimlenmiş domatesleri yerleştirin. Önceden ısıtılmış 200 °C fırında kıyma tamamen pişip üzeri kızarana kadar yaklaşık 30-35 dakika pişirin.",
     role: ["main"],
     category: ["protein"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1940,7 +1847,6 @@ export const meals = [
     instructions: "Patatesi elma dilimi, soğanı iri parçalar halinde doğrayın. Zeytinyağı, salça, yoğurt, ezilmiş sarımsak ve baharatları karıştırın. Tavuk butlarını ve sebzeleri sosla harmanlayıp fırın kabına yerleştirin. Önceden ısıtılmış 200 °C fırında tavuk tamamen pişip üzeri kızarana kadar yaklaşık 45-55 dakika pişirin.",
     role: ["main"],
     category: ["protein"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1959,7 +1865,6 @@ export const meals = [
     instructions: "Yoğurdu soğuk suyla pürüzsüz olana kadar çırpın. Salatalığı küçük küpler halinde doğrayın; sarımsağı ezin. Salatalık, sarımsak ve tuzu yoğurda ekleyip karıştırın. Üzerine kuru nane ve zeytinyağı gezdirin. Soğuk servis edin.",
     role: ["side"],
     category: ["protein"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -1973,7 +1878,6 @@ export const meals = [
     instructions: "Lahmacunları ambalajından çıkarın ve ürünün üzerindeki pişirme talimatlarına göre önceden ısıtılmış fırında ısıtın. Sıcak servis edin.",
     role: ["main"],
     category: ["carbohydrate"],
-    canCombine: false,
     canHaveSide: false,
     canSA: true,
     image: ""
@@ -1998,7 +1902,6 @@ export const meals = [
     instructions: "Soğanın kök kısmını kesmeden üst tarafından başlayarak dilimlere ayırın ve katlarını çiçek gibi açın. Un, mısır nişastası ve baharatları karıştırın. Soğanı önce unlu karışıma bulayın; çırpılmış yumurta ve süt karışımına batırıp galeta unuyla kaplayın. Kızgın ayçiçeği yağında dışı altın rengi ve içi yumuşayana kadar dikkatlice kızartıp süzün. Mayonez ve ketçabı karıştırarak yanında servis edin.",
     role: ["helper"],
     category: ["carbohydrate"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""
@@ -2021,7 +1924,6 @@ export const meals = [
     instructions: "Tavuğu iri küpler halinde doğrayın. Soğanı rendeleyip suyunu sıkın; yoğurt, zeytinyağı, salça, ezilmiş sarımsak ve baharatlarla karıştırın. Tavukları bu sosta buzdolabında en az 30 dakika marine edin. Tavukları şişlere dizip ızgarada veya kızgın tavada, her tarafı kızarıp tamamen pişene kadar çevirerek pişirin.",
     role: ["main"],
     category: ["protein"],
-    canCombine: true,
     canHaveSide: true,
     canSA: false,
     image: ""

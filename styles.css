@@ -36,8 +36,8 @@ body {
   width: 100%;
   min-height: 9rem;
   padding: 1rem;
-background-color: orangered;
-cursor: pointer;
+  background-color: orangered;
+  cursor: pointer;
 }
 
 #manuel-selection-options {
@@ -548,7 +548,7 @@ ul {
     width: 2.5rem;
     height: 2.5rem;
     border-radius: 0.8rem;
-    background: url("./asssets/logo.svg") center / contain no-repeat;
+    background: url("./asssets/icons/logo.svg") center / contain no-repeat;
   }
 
   .navbar {
@@ -673,7 +673,9 @@ ul {
 
   .selection {
     cursor: pointer;
-    transition: border-color 150ms ease, box-shadow 150ms ease;
+    transition:
+      border-color 150ms ease,
+      box-shadow 150ms ease;
   }
 
   .selection:hover,
@@ -855,8 +857,6 @@ ul {
   }
 }
 
-
-/* Keep the pre-existing mobile controls and bottom navigation intact. */
 @media (max-width: 899.98px) {
   .site-header {
     display: contents;
@@ -905,47 +905,47 @@ ul {
 }
 
 .selection:nth-child(1) .selection-icon {
-  background-image: url("./asssets/daily.svg");
+  background-image: url("./asssets/icons/daily.svg");
 }
 
 .selection:nth-child(2) .selection-icon {
-  background-image: url("./asssets/dessert.svg");
+  background-image: url("./asssets/icons/dessert.svg");
 }
 
 .selection:nth-child(3) .selection-icon {
-  background-image: url("./asssets/weekly.svg");
+  background-image: url("./asssets/icons/weekly.svg");
 }
 
 .navbar a[href="#main-page"] .nav-icon {
-  background-image: url("./asssets/mainpage-black.svg");
+  background-image: url("./asssets/icons/mainpage-black.svg");
 }
 
 .navbar a[href="#ing-list-container"] .nav-icon {
-  background-image: url("./asssets/ingredient-black.svg");
+  background-image: url("./asssets/icons/ingredient-black.svg");
 }
 
 .navbar a[href="#shop-list-container"] .nav-icon {
-  background-image: url("./asssets/shopping-black.svg");
+  background-image: url("./asssets/icons/shopping-black.svg");
 }
 
 .navbar a[href="#settings"] .nav-icon {
-  background-image: url("./asssets/settings-black.svg");
+  background-image: url("./asssets/icons/settings-black.svg");
 }
 
 .navbar a[aria-current="page"][href="#main-page"] .nav-icon {
-  background-image: url("./asssets/mainpage-white.svg");
+  background-image: url("./asssets/icons/mainpage-white.svg");
 }
 
 .navbar a[aria-current="page"][href="#ing-list-container"] .nav-icon {
-  background-image: url("./asssets/ingredient-white.svg");
+  background-image: url("./asssets/icons/ingredient-white.svg");
 }
 
 .navbar a[aria-current="page"][href="#shop-list-container"] .nav-icon {
-  background-image: url("./asssets/shopping-white.svg");
+  background-image: url("./asssets/icons/shopping-white.svg");
 }
 
 .navbar a[aria-current="page"][href="#settings"] .nav-icon {
-  background-image: url("./asssets/settings-white.svg");
+  background-image: url("./asssets/icons/settings-white.svg");
 }
 
 /* Mobile layout: selection controls first, results below, navigation at the bottom. */
@@ -1594,8 +1594,11 @@ ul {
     background: #00645b;
     color: #fff;
     font-weight: 600;
-    transition: background-color 150ms ease, color 150ms ease,
-      border-color 150ms ease, box-shadow 150ms ease;
+    transition:
+      background-color 150ms ease,
+      color 150ms ease,
+      border-color 150ms ease,
+      box-shadow 150ms ease;
   }
 
   .btn:hover,
@@ -1766,4 +1769,236 @@ ul {
     background: #004f48;
     color: #fff;
   }
+}
+
+/* Settings recipe suggestion form */
+#settings .settings-container {
+  width: min(760px, calc(100% - 2rem));
+  margin: 2.5rem auto 6rem;
+}
+
+#settings details {
+  overflow: hidden;
+  border: 1px solid #d4dcd8;
+  border-radius: 1.35rem;
+  background: #fff;
+}
+
+#settings summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 6rem;
+  padding: 1rem 1.25rem;
+  color: #242522;
+  cursor: pointer;
+  font-size: 1.15rem;
+  font-weight: 700;
+  list-style: none;
+}
+
+#settings summary::-webkit-details-marker {
+  display: none;
+}
+
+#settings summary::marker {
+  content: "";
+}
+
+#settings summary::after {
+  flex: 0 0 auto;
+  width: 0.55rem;
+  height: 0.55rem;
+  border-right: 2px solid #00645b;
+  border-bottom: 2px solid #00645b;
+  content: "";
+  transform: rotate(45deg);
+  transition: transform 160ms ease;
+}
+
+#settings details[open] > summary {
+  border-bottom: 1px solid #e3e8e4;
+}
+
+#settings details[open] > summary::after {
+  transform: rotate(225deg);
+}
+
+#settings summary:focus-visible {
+  outline: 2px solid #00645b;
+  outline-offset: -3px;
+}
+
+#recipe-suggestion-form {
+  display: grid;
+  gap: 0.75rem;
+  padding: 1.25rem;
+}
+
+#recipe-suggestion-form label {
+  display: grid;
+  gap: 0.4rem;
+  color: #424a46;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+#name-recipe,
+#instruction-recipe,
+#recipe-suggestion-form .ingredient-row input {
+  width: 100%;
+  min-height: 2.8rem;
+  padding: 0.7rem 0.85rem;
+  border: 1px solid #d4dcd8;
+  border-radius: 0.85rem;
+  background: #f4f3ee;
+  color: #242522;
+  font: inherit;
+}
+
+#instruction-recipe {
+  min-height: 8rem;
+  resize: vertical;
+}
+
+#recipe-suggestion-form .recipe-choice-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  min-width: 0;
+  padding: 0.85rem;
+  border: 1px solid #d4dcd8;
+  border-radius: 1rem;
+  background: #faf8f2;
+}
+
+#recipe-suggestion-form .recipe-choice-group legend {
+  padding: 0 0.3rem;
+  color: #424a46;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+#recipe-suggestion-form .recipe-choice-group label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.55rem 0.75rem;
+  border: 1px solid #d4dcd8;
+  border-radius: 999px;
+  background: #fff;
+  cursor: pointer;
+}
+
+#recipe-suggestion-form .recipe-choice-group input {
+  accent-color: #00645b;
+}
+
+#name-recipe:focus-visible,
+#instruction-recipe:focus-visible,
+#recipe-suggestion-form .ingredient-row input:focus-visible {
+  border-color: #00645b;
+  outline: 2px solid rgba(0, 100, 91, 0.18);
+  outline-offset: 1px;
+}
+
+#ingredient-rows {
+  display: grid;
+  gap: 0.65rem;
+}
+
+#recipe-suggestion-form .ingredient-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(7rem, 0.65fr);
+  align-items: end;
+  gap: 0.75rem;
+  padding: 0.9rem;
+  border: 1px solid #d4dcd8;
+  border-radius: 1rem;
+  background: #faf8f2;
+}
+
+#recipe-suggestion-form .ingredient-row button {
+  grid-column: 1 / -1;
+  justify-self: start;
+  min-height: 2.5rem;
+  padding: 0.55rem 1rem;
+  border: 1px solid #d4dcd8;
+  border-radius: 0.85rem;
+  background: #f3f2ec;
+  color: #424a46;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#recipe-suggestion-form button:hover,
+#recipe-suggestion-form button:focus-visible {
+  border-color: #00645b;
+  background: #e0ebe7;
+  color: #004f48;
+}
+
+#recipe-suggestion-form button:focus-visible {
+  outline: 2px solid #00645b;
+  outline-offset: 2px;
+}
+
+#add-ingredient,
+#recipe-suggestion-form button[type="submit"] {
+  width: fit-content;
+  min-height: 2.75rem;
+  padding: 0.65rem 1.25rem;
+  border: 1px solid transparent;
+  border-radius: 0.9rem;
+  background: #00645b;
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#add-ingredient:hover,
+#add-ingredient:focus-visible,
+#recipe-suggestion-form button[type="submit"]:hover,
+#recipe-suggestion-form button[type="submit"]:focus-visible {
+  border-color: transparent;
+  background: #004f48;
+  color: #fff;
+}
+
+@media (max-width: 899.98px) {
+  #settings .settings-container {
+    width: 94%;
+    margin: 1.5rem auto 6rem;
+  }
+
+  #settings summary {
+    min-height: 4.4rem;
+    padding: 0.7rem 0.9rem;
+    font-size: 1rem;
+  }
+
+  #recipe-suggestion-form {
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 420px) {
+  #recipe-suggestion-form .ingredient-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+#settings details:hover {
+  border-color: #00645b;
+  box-shadow: 0 0 0 2px rgba(0, 100, 91, 0.08);
+}
+
+#recipe-suggestion-form .ingredient-row button:hover,
+#recipe-suggestion-form .ingredient-row button:focus-visible {
+  border-color: #00645b;
+  background: #e0ebe7;
+  color: #004f48;
 }

@@ -21,7 +21,6 @@
 - Yeni bir haftalık plan oluşturulurken kullanım sayaçları sıfırdan başlatılır.
 
 ## Yemek nesnesindeki boolean alanları
-- `canCombine`: Yemeğin aynı menüde başka bir yemekle kombinasyona girmesine izin verir.
 - `canHaveSide`: Yemeğin yanına ayrıca bir yardımcı/yan yemek eklenmesine izin verir.
 - `canSA` (*can stand alone*): Main yemeğin tek başına seçilebilmesine izin verir. Bu özel durum hem 2 hem 3 seçimi için geçerlidir; `true` ise helper veya side eklenmez.
 - Bu alanlar `false` ise ilgili kombinasyon veya tek başına seçim yapılmaz.

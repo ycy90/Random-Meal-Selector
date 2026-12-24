@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Ne Yesek?</title>
-  <link rel="icon" type="image/svg+xml" href="./asssets/favicon.svg">
+  <link rel="icon" type="image/svg+xml" href="./asssets/icons/favicon.svg">
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
@@ -101,7 +101,7 @@
     <label for="threec-sun" class="btn">3'lü Menü</label>
     <input type="radio" id="no-sun" name="sun-courses" value="none" class="course-radio">
     <label for="no-sun" class="btn btn-secondary">Seçim yok</label></div>
-  
+
 </div>
 </form>
 
@@ -202,7 +202,95 @@
 <section id="shop-list-container" class="hidden" aria-label="Alışveriş">
   <ul id="shop-list"></ul>
 </section>
-<section id="settings" class="hidden" aria-label="Ayarlar"></section>
+<section id="settings" class="hidden" aria-label="Ayarlar">
+  <div class="settings-container">
+    <details>
+  <summary>Yemek öner</summary>
+
+  <form id="recipe-suggestion-form" name="recipe-suggestion" method="POST" data-netlify="true">
+      <label for="name-recipe">Yemek Adı</label>
+      <input id="name-recipe" type="text" required>
+
+      <fieldset class="recipe-choice-group">
+        <legend>Yemek rolü</legend>
+        <label>
+          <input type="radio" name="recipe-role" value="main" required>
+          Ana yemek
+        </label>
+        <label>
+          <input type="radio" name="recipe-role" value="helper">
+          Yardımcı yemek
+        </label>
+        <label>
+          <input type="radio" name="recipe-role" value="side">
+          Yan yemek
+        </label>
+      </fieldset>
+
+      <fieldset class="recipe-choice-group">
+        <legend>Kategori</legend>
+        <label>
+          <input type="radio" name="recipe-category" value="protein" required>
+          Protein
+        </label>
+        <label>
+          <input type="radio" name="recipe-category" value="carbohydrate">
+          Karbonhidrat
+        </label>
+        <label>
+          <input type="radio" name="recipe-category" value="fiber">
+          Lif
+        </label>
+      </fieldset>
+
+      <fieldset class="recipe-choice-group">
+        <legend>Yanında yardımcı yemek sunulabilir mi?</legend>
+        <label>
+          <input type="radio" name="recipe-can-have-side" value="true" required>
+          Evet
+        </label>
+        <label>
+          <input type="radio" name="recipe-can-have-side" value="false">
+          Hayır
+        </label>
+      </fieldset>
+
+      <fieldset class="recipe-choice-group">
+        <legend>Tek başına servis edilebilir mi?</legend>
+        <label>
+          <input type="radio" name="recipe-can-stand-alone" value="true" required>
+          Evet
+        </label>
+        <label>
+          <input type="radio" name="recipe-can-stand-alone" value="false">
+          Hayır
+        </label>
+      </fieldset>
+
+      <div id="ingredient-rows">
+  <div class="ingredient-row">
+    <label>
+      Malzeme
+      <input class="ingredient-name" type="text" required>
+    </label>
+
+    <label>
+      Miktar (g)
+      <input class="ingredient-quantity" type="number" min="1" required>
+    </label>
+  </div>
+  <button id="add-ingredient" type="button">Malzeme ekle</button>
+</div>
+ <label for="instruction-recipe">Yemek Tarifi</label>
+     <textarea id="instruction-recipe" required></textarea>
+
+
+<input id="recipe-json" name="recipe-json" type="hidden">
+      <button type="submit">Gönder</button>
+    </form>
+</details>
+  </div>
+</section>
   <script type="module" src="index.js"></script>
 </body>
 </html>
