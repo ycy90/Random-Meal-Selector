@@ -516,8 +516,8 @@ function renderIngredients(ingredientTotals) {
 // SHOPPING LIST PAGE
 
 const shopList = document.getElementById("shop-list");
-
-const shoppingItems = [];
+const shoppingItems =
+  JSON.parse(localStorage.getItem("shoppingItems")) ?? [];
 
 function renderShoppingList() {
   shopList.replaceChildren();
@@ -534,6 +534,8 @@ function renderShoppingList() {
   }
 }
 
+renderShoppingList();
+
 ingList.addEventListener("click", (event) => {
   const button = event.target.closest(".ingredient-option");
   if (!button) return;
@@ -549,6 +551,8 @@ ingList.addEventListener("click", (event) => {
   } else {
     shoppingItems.splice(existingIndex, 1);
   }
+
+  localStorage.setItem("shoppingItems", JSON.stringify(shoppingItems));
   const isSelected = existingIndex === -1;
   button.classList.toggle("is-selected", isSelected);
   button.setAttribute("aria-pressed", String(isSelected));
@@ -571,34 +575,27 @@ addIngredient.addEventListener("click", () => {
     input.value = "";
   }
   const removeButton = document.createElement("button");
-removeButton.type = "button";
-removeButton.textContent = "Satırı kaldır";
+  removeButton.type = "button";
+  removeButton.textContent = "Malzemeyi Kaldır";
 
-removeButton.addEventListener("click", () => {
-  extraRow.remove();
+  removeButton.addEventListener("click", () => {
+    extraRow.remove();
+  });
+
+  extraRow.append(removeButton);
+  ingredientRows.append(extraRow);
 });
-
-extraRow.append(removeButton);
-ingredientRows.append(extraRow);
-});
-
-
 
 mealSuggestionForm.addEventListener("submit", () => {
   const ingredients = [];
 
   for (const row of ingredientRows.querySelectorAll(".ingredient-row")) {
-    const ingredientName = row
-      .querySelector(".ingredient-name")
-      .value.trim();
-    const quantity = Number(
-      row.querySelector(".ingredient-quantity").value,
-    );
+    const ingredientName = row.querySelector(".ingredient-name").value.trim();
+    const quantity = Number(row.querySelector(".ingredient-quantity").value);
 
     ingredients.push({
       name:
-        ingredientName[0].toLocaleUpperCase("tr-TR") +
-        ingredientName.slice(1),
+        ingredientName[0].toLocaleUpperCase("tr-TR") + ingredientName.slice(1),
       quantity,
     });
   }
@@ -606,18 +603,14 @@ mealSuggestionForm.addEventListener("submit", () => {
   const recipe = {
     name: document.getElementById("name-recipe").value.trim(),
     ingredient: ingredients,
-    instructions: document
-      .getElementById("instruction-recipe")
-      .value.trim(),
+    instructions: document.getElementById("instruction-recipe").value.trim(),
     role: [
-      mealSuggestionForm.querySelector(
-        'input[name="recipe-role"]:checked',
-      ).value,
+      mealSuggestionForm.querySelector('input[name="recipe-role"]:checked')
+        .value,
     ],
     category: [
-      mealSuggestionForm.querySelector(
-        'input[name="recipe-category"]:checked',
-      ).value,
+      mealSuggestionForm.querySelector('input[name="recipe-category"]:checked')
+        .value,
     ],
     canHaveSide:
       mealSuggestionForm.querySelector(
