@@ -2,6 +2,11 @@
 
 Ne Yesek? is a responsive meal planning app that helps users decide what to cook. Users can get a random daily meal or dessert, or create a weekly menu by choosing how many dishes they want for each day.
 
+## Live Demo
+
+- [GitHub Pages](https://github.com/ycy90/Random-Meal-Selector/deployments/github-pages)
+- [Netlify](https://randommealselect.netlify.app/)
+
 ## Features
 
 - Generate a random daily meal.

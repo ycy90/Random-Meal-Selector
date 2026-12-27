@@ -18,3 +18,8 @@
 ## CSS and Time
 - Since the assignment focused mainly on JavaScript, I spent most of my time understanding and implementing the app's logic.
 - I gave CSS less attention, so the stylesheet became less organized than I would have liked.
+
+## Images
+- Although I built this project for my bootcamp, I also plan to use it at home with my wife.
+- Finding suitable, properly licensed photos of local dishes has been difficult. I plan to add our own photos gradually as we make the dishes.
+- Please keep this in mind when evaluating the project, as meal images are not available yet.
