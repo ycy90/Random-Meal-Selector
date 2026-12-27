@@ -11,7 +11,6 @@
 
 ## Seçim modları
 - Kullanıcı haftalık seçimleri bir ön tanımlı modla veya manuel olarak belirleyebilir.
-- Ön tanımlı mod seçildiğinde her günün menü tercihi moda göre ayarlanır:
 - Manuel seçimde kullanıcı her gün için 2'li menü, 3'lü menü veya seçim yok tercihini ayrı ayrı belirler.
 - Hangi mod kullanılırsa kullanılsın, yemekler haftalık seçim ve tekrar sınırı kurallarına göre oluşturulur.
 
