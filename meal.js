@@ -76,7 +76,7 @@ export const meals = [
     category: ["carbohydrate"],
     canHaveSide: true,
     canSA: false,
-    image: ""
+    image: "./asssets/images/id_4.jpeg"
   },
   {
     id: 5,
@@ -229,7 +229,7 @@ export const meals = [
     category: ["protein"],
     canHaveSide: true,
     canSA: false,
-    image: ""
+    image: "./asssets/images/id_11.jpeg"
   },
   {
     id: 12,
@@ -251,7 +251,7 @@ export const meals = [
     category: ["protein"],
     canHaveSide: true,
     canSA: false,
-    image: ""
+    image: "./asssets/images/id_12.jpeg"
   },
   {
     id: 13,
@@ -481,7 +481,7 @@ export const meals = [
     category: ["fiber"],
     canHaveSide: true,
     canSA: false,
-    image: ""
+    image: "./asssets/images/id_23.jpeg"
   },
   {
     id: 24,
@@ -1090,7 +1090,7 @@ export const meals = [
     category: ["fiber"],
     canHaveSide: true,
     canSA: false,
-    image: ""
+    image: "./asssets/images/id_56.jpeg"
   },
   {
     id: 57,
@@ -1309,7 +1309,7 @@ export const meals = [
     category: ["carbohydrate"],
     canHaveSide: true,
     canSA: false,
-    image: ""
+    image: "./asssets/images/id_67.jpeg"
   },
   {
     id: 68,
